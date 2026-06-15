@@ -1,0 +1,244 @@
+.dasktop-section-contact {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+  padding: 200px 0 120px;
+}
+
+.dasktop-section-contact .contact-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+/* -- Title -- */
+.dasktop-section-contact .section-main-title {
+  height: auto;
+  width: 1157px;
+  max-width: 1157px;
+  min-width: 1157px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.dasktop-section-contact .title-contact {
+  font-family: 'Martian Mono', monospace;
+  font-weight: 700;
+  font-size: 245px;
+  color: var(--color-accent);
+  text-align: center;
+  letter-spacing: -7.35px;
+  line-height: 1;
+}
+
+.dasktop-section-contact .section-deco-title {
+  position: absolute;
+  left: 835px;
+  top: -107px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-accent-sub, #f94f46);
+  padding: 30px 70px 20px 70px;
+  transform: rotate(16deg);
+}
+
+.dasktop-section-contact .section-deco-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 60px;
+  color: var(--color-accent);
+  letter-spacing: -1.8px;
+  line-height: 1;
+}
+
+/* -- Text Box -- */
+.dasktop-section-contact .section-text-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.dasktop-section-contact .sub-title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-contact .sub-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 60px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-contact .sub-title p i {
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.dasktop-section-contact .sub-text {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-contact .sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-accent);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+/* -- Contact Tel -- */
+.dasktop-section-contact .contact-tel {
+  background-color: var(--color-accent-bright, #fdcb2a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 100px 20px 100px;
+}
+
+.dasktop-section-contact .contact-tel p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 100px;
+  color: var(--color-bg);
+  text-align: center;
+  line-height: 1;
+}
+
+/* MERGED FROM responsive.css */
+
+@media (max-width: 1024px) {
+
+  .dasktop-section-contact {
+    padding-top: 200px;
+    padding-bottom: 120px;
+  }
+
+  .dasktop-section-contact .contact-inner {
+    gap: 80px;
+  }
+
+  .dasktop-section-contact .section-main-title {
+    height: auto;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .dasktop-section-contact .title-contact {
+    font-size: 180px;
+    line-height: 1;
+    letter-spacing: -5.4px;
+  }
+
+  .dasktop-section-contact .section-deco-title {
+    left: 650px;
+    top: -107px;
+    padding: 30px 70px 20px 70px;
+  }
+
+  .dasktop-section-contact .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.5px;
+  }
+
+  .dasktop-section-contact .section-text-box {
+    gap: 16px;
+    width: 100%;
+  }
+
+  .dasktop-section-contact .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-contact .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-contact .contact-tel p {
+    font-size: ;
+    line-height: 1;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .dasktop-section-contact {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .dasktop-section-contact .contact-inner {
+    gap: 64px;
+  }
+
+  .dasktop-section-contact .title-contact {
+    font-size: 124px;
+    line-height: 1;
+    letter-spacing: -4.2px;
+  }
+
+  .dasktop-section-contact .section-deco-title {
+    left: 478px;
+    top: -89px;
+    padding: 30px 70px 20px;
+    transform: rotate(16deg);
+  }
+
+  .dasktop-section-contact .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.2px;
+  }
+
+  .dasktop-section-contact .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-contact .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+
+  .dasktop-section-contact .contact-tel {
+    width: 100%;
+    padding: 24px 20px 16px;
+  }
+
+  .dasktop-section-contact .contact-tel p {
+    font-size: ;
+    line-height: 1;
+  }
+
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .dasktop-section-contact {
+    margin: 0 auto;
+    padding-top: 280px;
+    padding-bottom: 120px;
+  }
+}

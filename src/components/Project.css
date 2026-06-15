@@ -1,0 +1,191 @@
+.dasktop-section-project {
+  position: relative;
+  padding-top: 315px;
+  padding-bottom: 0px;
+}
+
+.dasktop-section-project .project-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 96px;
+}
+
+.dasktop-section-project .section-main-title {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  min-width: 1157px;
+  max-width: 1157px;
+}
+
+.dasktop-section-project .section-main-title .title-project {
+  flex: 1 0 0;
+  font-family: 'Martian Mono', monospace;
+  font-weight: 700;
+  font-size: 245px;
+  line-height: 1;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -7.35px;
+}
+
+.dasktop-section-project .section-main-title .section-deco-title {
+  position: absolute;
+  left: -109px;
+  top: -139px;
+  background-color: var(--color-main);
+  padding: 30px 70px 20px;
+  transform: rotate(-13deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-project .section-main-title .section-deco-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 60px;
+  color: var(--color-accent);
+  letter-spacing: -1.8px;
+  line-height: 1;
+}
+
+.dasktop-section-project .section-text-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.dasktop-section-project .section-text-box .sub-title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-project .section-text-box .sub-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-style: italic;
+  font-size: 60px;
+  color: var(--color-bg);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-project .section-text-box .sub-text {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-project .section-text-box .sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+@media (max-width: 1024px) {
+
+  .dasktop-section-project {
+    padding-top: 315px;
+    padding-bottom: 0px;
+  }
+
+  .dasktop-section-project .project-inner {
+    gap: 96px;
+  }
+
+  .dasktop-section-project .section-main-title {
+    height: auto;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .dasktop-section-project .section-main-title .title-project {
+    font-size: 180px;
+    line-height: 1;
+    letter-spacing: -5.4px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title {
+    left: 112px;
+    top: -112px;
+    padding: 30px 70px 20px 70px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.5px;
+  }
+
+  .dasktop-section-project .section-text-box {
+    gap: 16px;
+    width: 100%;
+  }
+
+  .dasktop-section-project .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-project .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  
+}
+
+@media (max-width: 768px) {
+
+  .dasktop-section-project {
+    padding-top: 160px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .dasktop-section-project .project-inner {
+    gap: 48px;
+  }
+
+  .dasktop-section-project .section-main-title .title-project {
+    font-size: 124px;
+    line-height: 1;
+    letter-spacing: -4.2px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title {
+    left: 256px;
+    padding: 30px 70px 20px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.2px;
+  }
+
+  .dasktop-section-project .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-project .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+
+  
+}

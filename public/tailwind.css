@@ -3,12 +3,16 @@
   margin-right: auto
 }
 
+.w-\[95\%\] {
+  width: 95%
+}
+
 .w-full {
   width: 100%
 }
 
-.w-\[95\%\] {
-  width: 95%
+.max-w-\[1440px\] {
+  max-width: 1440px
 }
 
 .max-w-\[1740px\] {
@@ -21,4 +25,10 @@
 
 .overflow-hidden {
   overflow: hidden
+}
+
+@media (min-width: 1740px) {
+  .\33xl\:w-full {
+    width: 100%
+  }
 }

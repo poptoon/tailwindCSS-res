@@ -1,0 +1,601 @@
+.dasktop-section-teamproject {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+.dasktop-section-teamproject .teamproject-img {
+  width: 100%;
+  height: 927px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0;
+  overflow: hidden;
+}
+
+.dasktop-section-teamproject .teamproject-img-girl {
+  width: 781px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.dasktop-section-teamproject .teamproject-img-girl img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.dasktop-section-teamproject .team-img-sun {
+  position: absolute;
+  left: 70%;
+  top: 0;
+  width: 196px;
+  height: 194px;
+}
+
+.dasktop-section-teamproject .team-img-sun img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dasktop-section-teamproject .teamproject-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 84px;
+  padding-bottom: 118px;
+  padding-top: 118px;
+  position: relative;
+}
+
+.dasktop-section-teamproject .small-title-box {
+  width: 1440px;
+  max-width: 100%;
+  background-color: var(--color-bg);
+  border-radius: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 118px 0;
+}
+
+.dasktop-section-teamproject .small-main-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .small-main-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 132px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1;
+}
+
+.dasktop-section-teamproject .small-sub-box {
+  width: 457px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.dasktop-section-teamproject .small-sub-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .small-sub-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 36px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-teamproject .smaill-sub-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .smaill-sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-accent);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+.dasktop-section-teamproject .teamproject-list {
+  width: 100%;
+  max-width: 100%;
+  background-color: var(--color-accent);
+  border: 2px solid var(--color-bg);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 57px 80px;
+  position: relative;
+}
+
+.dasktop-section-teamproject .teamproject-list .left-box {
+  width: 547px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.dasktop-section-teamproject .teamproject-list .num-title {
+  width: 161px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.dasktop-section-teamproject .teamproject-list .num-title p {
+  font-family: 'Martian Mono', monospace;
+  font-size: 100px;
+  color: var(--color-accent-main, #21a0aa);
+  text-align: center;
+  line-height: 1;
+}
+
+.dasktop-section-teamproject .teamproject-list .text-box {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.dasktop-section-teamproject .teamproject-list .title-box {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .project-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .project-name p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 40px;
+  color: var(--color-bg);
+  letter-spacing: -1.2px;
+  line-height: 1;
+}
+
+.dasktop-section-teamproject .teamproject-list .big-caption {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .big-caption p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-bg);
+  letter-spacing: -0.9px;
+  line-height: 1.4;
+}
+
+.dasktop-section-teamproject .teamproject-list .desc {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.dasktop-section-teamproject .teamproject-list .en-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .en-text p {
+  font-family: var(--font-title);
+  font-size: 24px;
+  color: var(--color-bg);
+  letter-spacing: -0.72px;
+  line-height: 1.2;
+}
+
+.dasktop-section-teamproject .teamproject-list .kr-text {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .teamproject-list .kr-text p {
+  font-family: var(--font-main);
+  font-size: 18px;
+  color: var(--color-bg);
+  letter-spacing: -0.54px;
+  line-height: 1.4;
+}
+
+.dasktop-section-teamproject .teamproject-list .caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .teamproject-list .caption p {
+  font-family: var(--font-main);
+  font-size: 18px;
+  color: var(--color-bg);
+  letter-spacing: -0.54px;
+  line-height: 1.4;
+}
+
+.dasktop-section-teamproject .teamproject-list .teamproject-img-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  overflow: hidden;
+  position: relative;
+}
+
+.dasktop-section-teamproject .teamproject-list .teamproject-img-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.dasktop-section-teamproject .teamproject-list .teamproject-img-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 1024px) {
+
+  .dasktop-section-teamproject {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    height: 927px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 0;
+    z-index: 1;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .teamproject-img-girl {
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    width: 781px;
+    height: 744px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .team-img-sun {
+    position: absolute;
+    left: 70%;
+    top: 0px;
+    right: auto;
+    width: 196px;
+    height: 180px;
+  }
+
+  .dasktop-section-teamproject .teamproject-box {
+    width: 100%;
+    gap: 84px;
+    padding-top: 118px;
+    padding-bottom: 118px;
+  }
+
+  .dasktop-section-teamproject .small-title-box {
+    width: 100%;
+    padding: 118px 0;
+    gap: 32px;
+    border-radius: 34px;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-main-title p {
+    font-size: 120px;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-box {
+    width: 457px;
+    gap: 8px;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-title p {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .dasktop-section-teamproject .small-title-box .smaill-sub-text p {
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 57px 80px;
+    gap: 64px;
+    border-radius: 30px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .left-box {
+    width: 100%;
+    flex-direction: row;
+    gap: 28px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title {
+    width: 161px;
+    padding: 10px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title p {
+    font-size: 90px;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .text-box {
+    width: 100%;
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .project-name p {
+    font-size: 36px;
+    line-height: 1;
+    letter-spacing: -1.08px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .big-caption p {
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.8px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .desc {
+    width: 100%;
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .en-text p {
+    font-size: 22px;
+    line-height: 1.2;
+    letter-spacing: -0.66px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .kr-text p {
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .caption p {
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: -0.54px;
+  }
+
+  
+}
+
+@media (max-width: 768px) {
+
+  .dasktop-section-teamproject {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    gap: 40px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .teamproject-img-girl {
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .teamproject-img-girl img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .team-img-sun {
+    width: 100px;
+    height: 90px;
+    left: 70%;
+    right: auto;
+    top: -20px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .team-img-sun img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-teamproject .teamproject-box {
+    gap: 24px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .dasktop-section-teamproject .small-title-box {
+    padding: 60px 24px;
+    border-radius: 20px;
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-main-title p {
+    font-size: 52px;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-box {
+    width: 100%;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-title p {
+    font-size: ;
+    line-height: 1.2;
+  }
+
+  .dasktop-section-teamproject .small-title-box .smaill-sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list {
+    width: 100%;
+    padding: 32px 24px;
+    gap: 32px;
+    border-radius: 20px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .left-box {
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title {
+    width: auto;
+    padding: 0;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title p {
+    font-size: ;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .text-box {
+    gap: 12px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .title-box {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .project-name p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.72px;
+    text-align: left;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .big-caption p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .desc {
+    gap: 12px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .en-text p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.42px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .kr-text p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .caption p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .teamproject-img-list {
+    width: 100%;
+    height: auto;
+    position: relative;
+    right: auto;
+    bottom: auto;
+    align-items: center;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .teamproject-img-inner {
+    width: 60%;
+    height: 100%;
+    position: relative;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .teamproject-img-inner img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .dasktop-section-teamproject .teamproject-img-right {
+    width: 60%;
+    height: auto;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .dasktop-section-teamproject .teamproject-img-right {
+    width: 70%;
+    margin: 0 auto;
+    height: auto;
+  }
+}

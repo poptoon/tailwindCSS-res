@@ -1,0 +1,327 @@
+.dasktop-section-about {
+  position: relative;
+  padding-top: 320px;
+  padding-bottom: 160px;
+}
+
+.dasktop-section-about .about-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+.dasktop-section-about .section-main-title {
+  height: auto;
+  width: 432px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.dasktop-section-about .section-main-title .title-me {
+  flex: 1 0 0;
+  font-family: 'Martian Mono', monospace;
+  font-weight: 700;
+  font-size: 245px;
+  line-height: 1;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -7.35px;
+}
+
+.dasktop-section-about .section-main-title .section-deco-title {
+  position: absolute;
+  left: 66.58px;
+  top: -47.73px;
+  background-color: var(--color-main);
+  padding: 30px 70px 20px;
+  transform: translate(-50%, -50%) rotate(-13deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-about .section-main-title .section-deco-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 60px;
+  color: var(--color-accent);
+  letter-spacing: -1.8px;
+  line-height: 1;
+}
+
+.dasktop-section-about .section-main-title .paper-airplane {
+  position: absolute;
+  left: 365px;
+  top: 195px;
+  width: 133px;
+  height: 100px;
+}
+
+.dasktop-section-about .abuot-main-text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 72px;
+}
+
+.dasktop-section-about .section-text-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.dasktop-section-about .section-text-box .sub-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 60px;
+  color: var(--color-bg);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-about .section-text-box .sub-title p i {
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.dasktop-section-about .section-text-box .sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+.dasktop-section-about .about-buttom-box {
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.dasktop-section-about .about-buttom-box .edu-title {
+  width: 30%;
+}
+
+.dasktop-section-about .about-buttom-box .edu-title p {
+  font-family: var(--font-pp-editorial-new);
+  font-size: 28px;
+  color: var(--color-bg);
+  letter-spacing: -0.56px;
+  line-height: 1;
+}
+
+.dasktop-section-about .about-buttom-box .edu-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 65%;
+}
+
+.dasktop-section-about .about-buttom-box .edu-list {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.dasktop-section-about .about-buttom-box .check-icon {
+  width: 14px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.dasktop-section-about .about-buttom-box .edu-list-text p {
+  font-family: var(--font-main);
+  font-size: 22px;
+  color: var(--color-bg);
+  letter-spacing: -0.66px;
+  line-height: 1.2;
+}
+
+@media (max-width: 1024px) {
+
+  .dasktop-section-about {
+    padding-top: 320px;
+    padding-bottom: 160px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .dasktop-section-about .about-inner {
+    gap: 80px;
+  }
+
+  .dasktop-section-about .section-main-title {
+    height: auto;
+    min-width: 432px;
+    max-width: 432px;
+  }
+
+  .dasktop-section-about .section-main-title .title-me {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -5.4px;
+  }
+
+  .dasktop-section-about .section-deco-title {
+    left: -39px;
+    top: -97px;
+  }
+
+  .dasktop-section-about .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.5px;
+  }
+
+  .dasktop-section-about .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-about .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-about .paper-airplane {
+    width: 133px;
+    height: 100px;
+    left: 365px;
+    top: 195px;
+  }
+
+  .dasktop-section-about .abuot-main-text {
+    gap: 72px;
+  }
+
+  .dasktop-section-about .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-about .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-about .about-buttom-box {
+    gap: 24px;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .dasktop-section-about .edu-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -0.56px;
+  }
+
+  .dasktop-section-about .edu-text {
+    width: 661px;
+    gap: 10px;
+  }
+
+  .dasktop-section-about .edu-list-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+  }
+
+  
+}
+
+@media (max-width: 768px) {
+
+  .dasktop-section-about {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .dasktop-section-about .about-inner {
+    gap: 48px;
+  }
+
+  .dasktop-section-about .section-main-title {
+    height: auto;
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+  }
+
+  .dasktop-section-about .section-main-title .title-me {
+    font-size: 124px;
+    line-height: 1;
+    letter-spacing: -4.2px;
+  }
+
+  .dasktop-section-about .section-main-title .section-deco-title {
+    left: -20px;
+    top: -50px;
+    padding: 16px 40px 12px;
+  }
+
+  .dasktop-section-about .section-main-title .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.08px;
+  }
+
+  .dasktop-section-about .section-main-title .paper-airplane {
+    width: 80px;
+    height: 60px;
+    left: 170px;
+    top: 90px;
+  }
+
+  .dasktop-section-about .abuot-main-text {
+    gap: 40px;
+  }
+
+  .dasktop-section-about .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-about .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+
+  .dasktop-section-about .about-buttom-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dasktop-section-about .about-buttom-box .edu-title p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+    text-align: center;
+  }
+
+  .dasktop-section-about .about-buttom-box .edu-text {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .dasktop-section-about .about-buttom-box .edu-list-text p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.42px;
+  }
+
+  
+}

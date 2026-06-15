@@ -1,0 +1,112 @@
+.dasktop-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.dasktop-header .inner {
+  display: flex;
+}
+
+/* -- logo -- */
+.dasktop-header .logo {
+  flex: 1 0 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 5px 6px;
+}
+
+.dasktop-header .logo p {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--color-bg);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* -- gnb -- */
+.dasktop-header .gnb {
+  flex: 1 0 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 36px;
+  font-family: var(--font-pp-editorial-new);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-bg);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.dasktop-header .gnb a {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.gnb-item {
+  font-family: var(--font-pp-editorial-new);
+  font-weight: 200;
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--color-black);
+  white-space: nowrap;
+}
+
+.dasktop-header .gnb a:hover {
+  color: var(--color-main);
+}
+
+.dasktop-header .mobile-menu {
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+
+  .dasktop-header {
+    padding: 20px 40px;
+  }
+
+  .dasktop-header .gnb {
+    gap: 36px;
+  }
+
+  
+}
+
+@media (max-width: 768px) {
+
+  .dasktop-header {
+    padding: 24px;
+    height: 80px;
+  }
+
+  .dasktop-header .gnb {
+    display: none;
+  }
+
+  .dasktop-header .mobile-menu {
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+
+  .dasktop-header .mobile-menu img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .dasktop-header .logo p {
+    font-size: ;
+    line-height: 1.2;
+  }
+
+  
+}
