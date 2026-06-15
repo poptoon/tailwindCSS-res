@@ -1,0 +1,2487 @@
+/* ============================================
+   CSS Design Tokens (from tokens.json - Desktop)
+   ============================================ */
+:root {
+  --width-container: 1740px;
+  --width-section: 1740px;
+  --width-section-inner: 1200px;
+
+  --color-bg: #000000;
+  --color-main: #ff4b4b;
+  --color-gray: #5d5d5d;
+  --color-accent: #ffffff;
+  --font-main: "Pretendard Variable";
+  --font-title: "Montserrat";
+}
+
+/* ============================================
+   @font-face Declarations
+   ============================================ */
+@font-face {
+  font-family: 'Martian Mono';
+  src: url('./public/font/MartianMono-VariableFont_wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Editorial New';
+  src: url('./public/font/PPEditorialNew-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Editorial New';
+  src: url('./public/font/PPEditorialNew-Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Editorial New';
+  src: url('./public/font/PPEditorialNew-Ultrabold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Editorial New';
+  src: url('./public/font/PPEditorialNew-UltraboldItalic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Editorial New';
+  src: url('./public/font/PPEditorialNew-Ultralight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'PP Editorial New';
+  src: url('./public/font/PPEditorialNew-UltralightItalic.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('./public/font/Pretendard-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('./public/font/Pretendard-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('./public/font/Pretendard-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ============================================
+   Reset & Base
+   ============================================ */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* ============================================
+   Common Container
+   ============================================ */
+.container {
+  width: 100%;
+  max-width: var(--width-container);
+  margin: 0 auto;
+}
+
+.container-inner {
+  width: var(--width-section-inner);
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ============================================
+   HEADER : dasktop-header
+   ============================================ */
+.dasktop-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.dasktop-header .inner {
+  display: flex;
+}
+
+/* -- logo -- */
+.dasktop-header .logo {
+  flex: 1 0 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 5px 6px;
+}
+
+.dasktop-header .logo p {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--color-bg);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* -- gnb -- */
+.dasktop-header .gnb {
+  flex: 1 0 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 36px;
+  font-family: 'PP Editorial New', serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-bg);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.dasktop-header .gnb a {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.dasktop-header .gnb a:hover {
+  color: var(--color-main);
+}
+
+.dasktop-header .mobile-menu {
+  display: none;
+  cursor: pointer;
+}
+
+/* ============================================
+   HERO : dasktop-section-hero
+   ============================================ */
+.dasktop-section-hero {
+  position: relative;
+  height: 1188px;
+  padding-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  /* overflow: hidden; */
+}
+
+/* -- hero-inner -- */
+.dasktop-section-hero .hero-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 369px;
+  padding-top: 48px;
+  position: relative;
+  z-index: 2;
+}
+
+/* -- hero-main-title -- */
+.dasktop-section-hero .hero-main-title {
+  flex: 1 0 0;
+  min-width: 0;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 132px;
+}
+
+.dasktop-section-hero .hero-main-title h1 {
+  font-family: 'Martian Mono', monospace;
+  font-weight: 700;
+  font-size: 158px;
+  line-height: 1;
+  color: var(--color-bg);
+  letter-spacing: -11.06px;
+}
+
+/* -- hero-sub-text -- */
+.dasktop-section-hero .hero-sub-text {
+  width: 498px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 8px;
+}
+
+.dasktop-section-hero .hero-sub-text p {
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--color-bg);
+  text-align: right;
+  letter-spacing: -0.48px;
+  width: 338px;
+}
+
+/* -- hero-img -- */
+.dasktop-section-hero .hero-img {
+  position: absolute;
+  left: 870px;
+  top: 120px;
+  width: 932px;
+  height: 932px;
+  z-index: 1;
+}
+
+.dasktop-section-hero .hero-img img {
+  width: 100%;
+  height: 984px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* ============================================
+   ABOUT : dasktop-section-about
+   ============================================ */
+.dasktop-section-about {
+  position: relative;
+  padding-top: 320px;
+  padding-bottom: 160px;
+}
+
+.dasktop-section-about .about-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+.dasktop-section-about .section-main-title {
+  height: auto;
+  width: 432px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.dasktop-section-about .section-main-title .title-me {
+  flex: 1 0 0;
+  font-family: 'Martian Mono', monospace;
+  font-weight: 700;
+  font-size: 245px;
+  line-height: 1;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -7.35px;
+}
+
+.dasktop-section-about .section-main-title .section-deco-title {
+  position: absolute;
+  left: 66.58px;
+  top: -47.73px;
+  background-color: var(--color-main);
+  padding: 30px 70px 20px;
+  transform: translate(-50%, -50%) rotate(-13deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-about .section-main-title .section-deco-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 60px;
+  color: var(--color-accent);
+  letter-spacing: -1.8px;
+  line-height: 1;
+}
+
+.dasktop-section-about .section-main-title .paper-airplane {
+  position: absolute;
+  left: 365px;
+  top: 195px;
+  width: 133px;
+  height: 100px;
+}
+
+.dasktop-section-about .abuot-main-text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 72px;
+}
+
+.dasktop-section-about .section-text-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.dasktop-section-about .section-text-box .sub-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 60px;
+  color: var(--color-bg);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-about .section-text-box .sub-title p i {
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.dasktop-section-about .section-text-box .sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+.dasktop-section-about .about-buttom-box {
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.dasktop-section-about .about-buttom-box .edu-title {
+  width: 30%;
+}
+
+.dasktop-section-about .about-buttom-box .edu-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 28px;
+  color: var(--color-bg);
+  letter-spacing: -0.56px;
+  line-height: 1;
+}
+
+.dasktop-section-about .about-buttom-box .edu-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 65%;
+}
+
+.dasktop-section-about .about-buttom-box .edu-list {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.dasktop-section-about .about-buttom-box .check-icon {
+  width: 14px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.dasktop-section-about .about-buttom-box .edu-list-text p {
+  font-family: var(--font-main);
+  font-size: 22px;
+  color: var(--color-bg);
+  letter-spacing: -0.66px;
+  line-height: 1.2;
+}
+
+/* ============================================
+   SKILL : dasktop-section-skill
+   ============================================ */
+.dasktop-section-skill {
+  position: relative;
+  padding: 200px 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.dasktop-section-skill .skill-inner {
+  width: 100%;
+  height: 1371px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* Icons */
+.dasktop-section-skill .skill-inner [class^="skill-icon"] {
+  position: absolute;
+  overflow: hidden;
+}
+
+.dasktop-section-skill .skill-inner .skill-icon1 {
+  left: 15.11%;
+  top: 173px;
+  width: 125px;
+  height: 124px;
+}
+
+.dasktop-section-skill .skill-inner .skill-icon2 {
+  left: 82.41%;
+  top: 377px;
+  width: 143px;
+  height: 129px;
+}
+
+.dasktop-section-skill .skill-inner .skill-icon3 {
+  left: 23.74%;
+  top: 519px;
+  width: 144px;
+  height: 139px;
+}
+
+.dasktop-section-skill .skill-inner .skill-icon4 {
+  left: 73.51%;
+  top: 946px;
+  width: 123px;
+  height: 138px;
+}
+
+.dasktop-section-skill .skill-inner .skill-icon5 {
+  left: 10.80%;
+  top: 836px;
+  width: 101px;
+  height: 131px;
+}
+
+/* Texts */
+.dasktop-section-skill .skill-inner [class^="skill-text"] {
+  position: absolute;
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-bg);
+  border-radius: 80px;
+  padding: 40px 100px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dasktop-section-skill .skill-inner [class^="skill-text"] p {
+  font-family: 'PP Editorial New', serif;
+  font-weight: 200;
+  font-size: 100px;
+  line-height: 1;
+  color: var(--color-bg);
+  letter-spacing: -3px;
+  white-space: nowrap;
+}
+
+.dasktop-section-skill .skill-inner .skill-text-1 {
+
+
+  left: 51.47%;
+  top: 93.00px;
+  transform: translate(-50%, -50%);
+}
+
+.dasktop-section-skill .skill-inner .skill-text-1 p {
+  font-weight: 300;
+}
+
+.dasktop-section-skill .skill-inner .skill-text-2 {
+
+
+
+  left: 51.18%;
+  top: 275.79px;
+  transform: translate(-50%, -50%) rotate(-5.94deg);
+}
+
+.dasktop-section-skill .skill-inner .skill-text-3 {
+
+
+
+  left: 48.22%;
+  top: 493.40px;
+  transform: translate(-50%, -50%) rotate(6.09deg);
+}
+
+.dasktop-section-skill .skill-inner .skill-text-4 {
+
+
+
+  left: 45.10%;
+  top: 686.90px;
+  transform: translate(-50%, -50%) rotate(-4.25deg);
+}
+
+.dasktop-section-skill .skill-inner .skill-text-5 {
+
+
+  left: 53.99%;
+  top: 866.00px;
+  transform: translate(-50%, -50%);
+}
+
+.dasktop-section-skill .skill-inner .skill-text-6 {
+
+
+
+  left: 46.49%;
+  top: 1052.87px;
+  transform: translate(-50%, -50%) rotate(6.01deg);
+}
+
+.dasktop-section-skill .skill-inner .skill-text-7 {
+
+
+
+  left: 51.15%;
+  top: 1275.55px;
+  transform: translate(-50%, -50%) rotate(-3.87deg);
+}
+
+/* ============================================
+   PROJECT : dasktop-section-project
+   ============================================ */
+.dasktop-section-project {
+  position: relative;
+  padding-top: 315px;
+  padding-bottom: 0px;
+}
+
+.dasktop-section-project .project-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 96px;
+}
+
+.dasktop-section-project .section-main-title {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  min-width: 1157px;
+  max-width: 1157px;
+}
+
+.dasktop-section-project .section-main-title .title-project {
+  flex: 1 0 0;
+  font-family: 'Martian Mono', monospace;
+  font-weight: 700;
+  font-size: 245px;
+  line-height: 1;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -7.35px;
+}
+
+.dasktop-section-project .section-main-title .section-deco-title {
+  position: absolute;
+  left: -109px;
+  top: -139px;
+  background-color: var(--color-main);
+  padding: 30px 70px 20px;
+  transform: rotate(-13deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-project .section-main-title .section-deco-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 60px;
+  color: var(--color-accent);
+  letter-spacing: -1.8px;
+  line-height: 1;
+}
+
+.dasktop-section-project .section-text-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.dasktop-section-project .section-text-box .sub-title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-project .section-text-box .sub-title p {
+  font-family: 'PP Editorial New', serif;
+  font-style: italic;
+  font-size: 60px;
+  color: var(--color-bg);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-project .section-text-box .sub-text {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-project .section-text-box .sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+/* ============================================
+   TEAM PROJECT : dasktop-section-teamproject
+   ============================================ */
+.dasktop-section-teamproject {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+.dasktop-section-teamproject .teamproject-img {
+  width: 100%;
+  height: 927px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0;
+  overflow: hidden;
+}
+
+.dasktop-section-teamproject .teamproject-img-girl {
+  width: 781px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.dasktop-section-teamproject .teamproject-img-girl img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.dasktop-section-teamproject .team-img-sun {
+  position: absolute;
+  left: 70%;
+  top: 0;
+  width: 196px;
+  height: 194px;
+}
+
+.dasktop-section-teamproject .team-img-sun img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dasktop-section-teamproject .teamproject-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 84px;
+  padding-bottom: 118px;
+  padding-top: 118px;
+  position: relative;
+}
+
+.dasktop-section-teamproject .small-title-box {
+  width: 1440px;
+  max-width: 100%;
+  background-color: var(--color-bg);
+  border-radius: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 118px 0;
+}
+
+.dasktop-section-teamproject .small-main-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .small-main-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 132px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1;
+}
+
+.dasktop-section-teamproject .small-sub-box {
+  width: 457px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.dasktop-section-teamproject .small-sub-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .small-sub-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 36px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-teamproject .smaill-sub-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .smaill-sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-accent);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+.dasktop-section-teamproject .teamproject-list {
+  width: 100%;
+  max-width: 100%;
+  background-color: var(--color-accent);
+  border: 2px solid var(--color-bg);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 57px 80px;
+  position: relative;
+}
+
+.dasktop-section-teamproject .teamproject-list .left-box {
+  width: 547px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.dasktop-section-teamproject .teamproject-list .num-title {
+  width: 161px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.dasktop-section-teamproject .teamproject-list .num-title p {
+  font-family: 'Martian Mono', monospace;
+  font-size: 100px;
+  color: var(--color-accent-main, #21a0aa);
+  text-align: center;
+  line-height: 1;
+}
+
+.dasktop-section-teamproject .teamproject-list .text-box {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.dasktop-section-teamproject .teamproject-list .title-box {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .project-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .project-name p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 40px;
+  color: var(--color-bg);
+  letter-spacing: -1.2px;
+  line-height: 1;
+}
+
+.dasktop-section-teamproject .teamproject-list .big-caption {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .big-caption p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-bg);
+  letter-spacing: -0.9px;
+  line-height: 1.4;
+}
+
+.dasktop-section-teamproject .teamproject-list .desc {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.dasktop-section-teamproject .teamproject-list .en-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-teamproject .teamproject-list .en-text p {
+  font-family: var(--font-title);
+  font-size: 24px;
+  color: var(--color-bg);
+  letter-spacing: -0.72px;
+  line-height: 1.2;
+}
+
+.dasktop-section-teamproject .teamproject-list .kr-text {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .teamproject-list .kr-text p {
+  font-family: var(--font-main);
+  font-size: 18px;
+  color: var(--color-bg);
+  letter-spacing: -0.54px;
+  line-height: 1.4;
+}
+
+.dasktop-section-teamproject .teamproject-list .caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.dasktop-section-teamproject .teamproject-list .caption p {
+  font-family: var(--font-main);
+  font-size: 18px;
+  color: var(--color-bg);
+  letter-spacing: -0.54px;
+  line-height: 1.4;
+}
+
+.dasktop-section-teamproject .teamproject-list .teamproject-img-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  overflow: hidden;
+  position: relative;
+}
+
+.dasktop-section-teamproject .teamproject-list .teamproject-img-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.dasktop-section-teamproject .teamproject-list .teamproject-img-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================
+   UIUX : dasktop-section-uiux
+   ============================================ */
+.dasktop-section-uiux {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 320px;
+  padding-bottom: 240px;
+}
+
+.dasktop-section-uiux .uiux-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 310px;
+}
+
+.dasktop-section-uiux .small-title-box {
+  width: 1440px;
+  max-width: 100%;
+  background-color: var(--color-bg);
+  border-radius: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 118px 0;
+}
+
+.dasktop-section-uiux .small-main-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-uiux .small-main-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 132px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1;
+}
+
+.dasktop-section-uiux .small-sub-box {
+  width: 457px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.dasktop-section-uiux .small-sub-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-uiux .small-sub-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 36px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-uiux .smaill-sub-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.dasktop-section-uiux .smaill-sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-accent);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+.dasktop-section-uiux .uiux-box {
+  width: 1440px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+.dasktop-section-uiux .list {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 84px;
+}
+
+.dasktop-section-uiux .list-box {
+  width: 45%;
+  background-color: var(--color-accent);
+  border: 2px solid var(--color-bg);
+  border-radius: 40px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 25px 0;
+}
+
+.dasktop-section-uiux .heart-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  padding-right: 24px;
+}
+
+.dasktop-section-uiux .heart {
+  width: 25px;
+  height: 24px;
+  position: relative;
+}
+
+.dasktop-section-uiux .heart img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.dasktop-section-uiux .uiux-img {
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.dasktop-section-uiux .uiux-img-inner {
+  /* width: 678px;
+  height: 362px; */
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+
+.dasktop-section-uiux .uiux-img-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dasktop-section-uiux .uiux-img-name {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.dasktop-section-uiux .img-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-uiux .img-name p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 24px;
+  color: var(--color-bg);
+  text-align: center;
+  letter-spacing: -0.72px;
+  line-height: 1.2;
+}
+
+.dasktop-section-uiux .date {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-uiux .date p {
+  font-family: var(--font-title);
+  font-size: 16px;
+  color: var(--color-bg);
+  letter-spacing: -0.48px;
+  line-height: 1.4;
+}
+
+/* ============================================
+   CONTACT : dasktop-section-contact
+   ============================================ */
+.dasktop-section-contact {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+  padding: 200px 0 120px;
+}
+
+.dasktop-section-contact .contact-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+/* -- Title -- */
+.dasktop-section-contact .section-main-title {
+  height: auto;
+  width: 1157px;
+  max-width: 1157px;
+  min-width: 1157px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.dasktop-section-contact .title-contact {
+  font-family: 'Martian Mono', monospace;
+  font-weight: 700;
+  font-size: 245px;
+  color: var(--color-accent);
+  text-align: center;
+  letter-spacing: -7.35px;
+  line-height: 1;
+}
+
+.dasktop-section-contact .section-deco-title {
+  position: absolute;
+  left: 835px;
+  top: -107px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-accent-sub, #f94f46);
+  padding: 30px 70px 20px 70px;
+  transform: rotate(16deg);
+}
+
+.dasktop-section-contact .section-deco-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 60px;
+  color: var(--color-accent);
+  letter-spacing: -1.8px;
+  line-height: 1;
+}
+
+/* -- Text Box -- */
+.dasktop-section-contact .section-text-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.dasktop-section-contact .sub-title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-contact .sub-title p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 60px;
+  color: var(--color-accent);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.dasktop-section-contact .sub-title p i {
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.dasktop-section-contact .sub-text {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dasktop-section-contact .sub-text p {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--color-accent);
+  text-align: center;
+  letter-spacing: -0.54px;
+  line-height: 1.2;
+}
+
+/* -- Contact Tel -- */
+.dasktop-section-contact .contact-tel {
+  background-color: var(--color-accent-bright, #fdcb2a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 100px 20px 100px;
+}
+
+.dasktop-section-contact .contact-tel p {
+  font-family: 'PP Editorial New', serif;
+  font-size: 100px;
+  color: var(--color-bg);
+  text-align: center;
+  line-height: 1;
+}
+
+/* MERGED FROM responsive.css */
+/* ============================================
+   TABLET LAYOUT (768px ~ 1024px)
+   ============================================ */
+@media (max-width: 1024px) {
+
+
+  .dasktop-section-about .section-text-box {
+    gap: 16px;
+  }
+
+  /* ============================================
+     HEADER
+     ============================================ */
+  .dasktop-header {
+    padding: 20px 40px;
+  }
+
+  .dasktop-header .gnb {
+    gap: 36px;
+  }
+
+  /* ============================================
+     HERO : dasktop-section-hero
+     ============================================ */
+  .dasktop-section-hero {
+    height: 1276px;
+    padding-top: 48px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .dasktop-section-hero .hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 19px;
+    padding-top: 0;
+  }
+
+  .dasktop-section-hero .hero-main-title {
+    width: 100%;
+    padding-top: 24px;
+  }
+
+  .dasktop-section-hero .hero-main-title h1 {
+    font-size: 130px;
+    letter-spacing: -9.1px;
+    line-height: 1;
+  }
+
+  .dasktop-section-hero .hero-sub-text {
+    width: 100%;
+    padding: 0 8px;
+    justify-content: flex-start;
+  }
+
+  .dasktop-section-hero .hero-sub-text p {
+    font-size: 24px;
+    letter-spacing: -0.48px;
+    width: 338px;
+    text-align: left;
+    line-height: 1.2;
+  }
+
+  .dasktop-section-hero .hero-img {
+    width: 664px;
+    height: 664px;
+    left: 336px;
+    top: 522px;
+  }
+
+  /* ============================================
+     ABOUT : dasktop-section-about
+     ============================================ */
+  .dasktop-section-about {
+    padding-top: 320px;
+    padding-bottom: 160px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .dasktop-section-about .about-inner {
+    gap: 80px;
+  }
+
+  .dasktop-section-about .section-main-title {
+    height: auto;
+    min-width: 432px;
+    max-width: 432px;
+  }
+
+  .dasktop-section-about .section-main-title .title-me {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -5.4px;
+  }
+
+  .dasktop-section-about .section-deco-title {
+    left: -39px;
+    top: -97px;
+  }
+
+  .dasktop-section-about .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.5px;
+  }
+
+  .dasktop-section-about .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-about .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-about .paper-airplane {
+    width: 133px;
+    height: 100px;
+    left: 365px;
+    top: 195px;
+  }
+
+  .dasktop-section-about .abuot-main-text {
+    gap: 72px;
+  }
+
+  .dasktop-section-about .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-about .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-about .about-buttom-box {
+    gap: 24px;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .dasktop-section-about .edu-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -0.56px;
+  }
+
+  .dasktop-section-about .edu-text {
+    width: 661px;
+    gap: 10px;
+  }
+
+  .dasktop-section-about .edu-list-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+  }
+
+  /* ============================================
+     SKILL : dasktop-section-skill
+     ============================================ */
+  .dasktop-section-skill {
+    padding: 0px 10px;
+  }
+
+  .dasktop-section-skill .skill-inner {
+    width: 100%;
+    position: relative;
+    height: 1225px;
+  }
+
+  .dasktop-section-skill .skill-inner [class^="skill-text"] {
+    border-radius: 80px;
+    padding: 30px 70px 15px 70px;
+  }
+
+  .dasktop-section-skill .skill-inner [class^="skill-text"] p {
+    font-size: 70px;
+    line-height: 1;
+    letter-spacing: -2.1px;
+  }
+
+  /* Text Positions */
+  .dasktop-section-skill .skill-inner .skill-text-1 {
+    left: 38.18%;
+    top: 118px;
+    transform: none;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-2 {
+    left: 29.10%;
+    top: 249px;
+    transform: rotate(-5.94deg);
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-3 {
+    left: 24.71%;
+    top: 401px;
+    transform: rotate(6.09deg);
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-4 {
+    left: 29.59%;
+    top: 552px;
+    transform: rotate(-4.25deg);
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-5 {
+    left: 33.01%;
+    top: 677px;
+    transform: none;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-6 {
+    left: 10.25%;
+    top: 808px;
+    transform: rotate(6.01deg);
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-7 {
+    left: 23.44%;
+    top: 976px;
+    transform: rotate(-3.87deg);
+  }
+
+  /* Icon Positions and Sizes */
+  .dasktop-section-skill .skill-inner .skill-icon1 {
+    left: 19.63%;
+    top: 66px;
+    width: 101px;
+    height: 100px;
+    transform: none;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon2 {
+    left: 74.61%;
+    top: 318px;
+    width: 111px;
+    height: 100px;
+    transform: none;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon3 {
+    left: 15.53%;
+    top: 580px;
+    width: 104px;
+    height: 100px;
+    transform: none;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon4 {
+    left: 71.97%;
+    top: 807px;
+    width: 89px;
+    height: 100px;
+    transform: none;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon5 {
+    left: 12.30%;
+    top: 1017px;
+    width: 77px;
+    height: 100px;
+    transform: none;
+  }
+
+  /* ============================================
+     PROJECT : dasktop-section-project
+     ============================================ */
+  .dasktop-section-project {
+    padding-top: 315px;
+    padding-bottom: 0px;
+  }
+
+  .dasktop-section-project .project-inner {
+    gap: 96px;
+  }
+
+  .dasktop-section-project .section-main-title {
+    height: auto;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .dasktop-section-project .section-main-title .title-project {
+    font-size: 180px;
+    line-height: 1;
+    letter-spacing: -5.4px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title {
+    left: 112px;
+    top: -112px;
+    padding: 30px 70px 20px 70px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.5px;
+  }
+
+  .dasktop-section-project .section-text-box {
+    gap: 16px;
+    width: 100%;
+  }
+
+  .dasktop-section-project .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-project .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  /* ============================================
+     TEAM PROJECT : dasktop-section-teamproject
+     ============================================ */
+  .dasktop-section-teamproject {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 100%;
+    height: 927px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 0;
+    z-index: 1;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .teamproject-img-girl {
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    width: 781px;
+    height: 744px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .team-img-sun {
+    position: absolute;
+    left: 70%;
+    top: 0px;
+    right: auto;
+    width: 196px;
+    height: 180px;
+  }
+
+  .dasktop-section-teamproject .teamproject-box {
+    width: 100%;
+    gap: 84px;
+    padding-top: 118px;
+    padding-bottom: 118px;
+  }
+
+  .dasktop-section-teamproject .small-title-box {
+    width: 100%;
+    padding: 118px 0;
+    gap: 32px;
+    border-radius: 34px;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-main-title p {
+    font-size: 120px;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-box {
+    width: 457px;
+    gap: 8px;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-title p {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .dasktop-section-teamproject .small-title-box .smaill-sub-text p {
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 57px 80px;
+    gap: 64px;
+    border-radius: 30px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .left-box {
+    width: 100%;
+    flex-direction: row;
+    gap: 28px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title {
+    width: 161px;
+    padding: 10px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title p {
+    font-size: 90px;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .text-box {
+    width: 100%;
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .project-name p {
+    font-size: 36px;
+    line-height: 1;
+    letter-spacing: -1.08px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .big-caption p {
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.8px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .desc {
+    width: 100%;
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .en-text p {
+    font-size: 22px;
+    line-height: 1.2;
+    letter-spacing: -0.66px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .kr-text p {
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .caption p {
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: -0.54px;
+  }
+
+  /* ============================================
+     UIUX : dasktop-section-uiux
+     ============================================ */
+  .dasktop-section-uiux {
+    padding-top: 320px;
+    padding-bottom: 240px;
+  }
+
+  .dasktop-section-uiux .uiux-inner {
+    gap: 310px;
+  }
+
+  .dasktop-section-uiux .small-title-box {
+    width: 100%;
+    padding: 118px 0;
+    gap: 32px;
+    border-radius: 34px;
+  }
+
+  .dasktop-section-uiux .small-main-title p {
+    font-size: 120px;
+    line-height: 1;
+  }
+
+  .dasktop-section-uiux .small-sub-box {
+    width: 457px;
+    gap: 8px;
+  }
+
+  .dasktop-section-uiux .small-sub-title p {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .dasktop-section-uiux .smaill-sub-text p {
+    font-size: 16px;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-uiux .uiux-box {
+    width: 100%;
+    gap: 64px;
+  }
+
+  .dasktop-section-uiux .list {
+    width: 100%;
+    justify-content: center;
+    gap: 64px 84px;
+  }
+
+  .dasktop-section-uiux .list-box {
+    width: 678px;
+    padding: 25px 0;
+    gap: 10px;
+    border-radius: 40px;
+  }
+
+  .dasktop-section-uiux .date p {
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.48px;
+  }
+
+  /* ============================================
+     CONTACT : dasktop-section-contact
+     ============================================ */
+  .dasktop-section-contact {
+    padding-top: 200px;
+    padding-bottom: 120px;
+  }
+
+  .dasktop-section-contact .contact-inner {
+    gap: 80px;
+  }
+
+  .dasktop-section-contact .section-main-title {
+    height: auto;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .dasktop-section-contact .title-contact {
+    font-size: 180px;
+    line-height: 1;
+    letter-spacing: -5.4px;
+  }
+
+  .dasktop-section-contact .section-deco-title {
+    left: 650px;
+    top: -107px;
+    padding: 30px 70px 20px 70px;
+  }
+
+  .dasktop-section-contact .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.5px;
+  }
+
+  .dasktop-section-contact .section-text-box {
+    gap: 16px;
+    width: 100%;
+  }
+
+  .dasktop-section-contact .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-contact .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+
+  .dasktop-section-contact .contact-tel p {
+    font-size: ;
+    line-height: 1;
+  }
+}
+
+/* ============================================
+   MOBILE LAYOUT (max-width: 768px)
+   ============================================ */
+@media (max-width: 768px) {
+
+  /* ============================================
+     HEADER : dasktop-header
+     ============================================ */
+  .dasktop-header {
+    padding: 24px;
+    height: 80px;
+  }
+
+  .dasktop-header .gnb {
+    display: none;
+  }
+
+  .dasktop-header .mobile-menu {
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+
+  .dasktop-header .mobile-menu img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .dasktop-header .logo p {
+    font-size: ;
+    line-height: 1.2;
+  }
+
+  /* ============================================
+     HERO : dasktop-section-hero
+     ============================================ */
+  .dasktop-section-hero {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .dasktop-section-hero .hero-inner {
+    padding: 0 24px;
+    gap: 24px;
+  }
+
+  .dasktop-section-hero .hero-main-title h1 {
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -1.92px;
+  }
+
+  .dasktop-section-hero .hero-sub-text {
+    max-width: 300px;
+  }
+
+  .dasktop-section-hero .hero-sub-text p {
+    font-size: 18px;
+    line-height: 1.2;
+    letter-spacing: -0.54px;
+  }
+
+  .dasktop-section-hero .hero-img {
+    margin-top: 40px;
+    padding: 0 24px;
+    height: auto;
+    left: 20px;
+    top: 406px;
+  }
+
+  .dasktop-section-hero .hero-img img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* ============================================
+     ABOUT : dasktop-section-about
+     ============================================ */
+  .dasktop-section-about {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .dasktop-section-about .about-inner {
+    gap: 48px;
+  }
+
+  .dasktop-section-about .section-main-title {
+    height: auto;
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+  }
+
+  .dasktop-section-about .section-main-title .title-me {
+    font-size: 124px;
+    line-height: 1;
+    letter-spacing: -4.2px;
+  }
+
+  .dasktop-section-about .section-main-title .section-deco-title {
+    left: -20px;
+    top: -50px;
+    padding: 16px 40px 12px;
+  }
+
+  .dasktop-section-about .section-main-title .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.08px;
+  }
+
+  .dasktop-section-about .section-main-title .paper-airplane {
+    width: 80px;
+    height: 60px;
+    left: 170px;
+    top: 90px;
+  }
+
+  .dasktop-section-about .abuot-main-text {
+    gap: 40px;
+  }
+
+  .dasktop-section-about .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-about .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+
+  .dasktop-section-about .about-buttom-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dasktop-section-about .about-buttom-box .edu-title p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+    text-align: center;
+  }
+
+  .dasktop-section-about .about-buttom-box .edu-text {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .dasktop-section-about .about-buttom-box .edu-list-text p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.42px;
+  }
+
+  /* ============================================
+     SKILL : dasktop-section-skill
+     ============================================ */
+  .dasktop-section-skill {
+    padding-top: 200px;
+    padding-bottom: 200px;
+  }
+
+  .dasktop-section-skill .skill-inner {
+    width: 100%;
+    height: 918px;
+  }
+
+  /* Icons */
+  .dasktop-section-skill .skill-inner .skill-icon1 {
+    left: 20.18%;
+    top: 61px;
+    width: 93px;
+    height: 92px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon2 {
+    left: 68.49%;
+    top: 209px;
+    width: 102px;
+    height: 92px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon3 {
+    left: 16.80%;
+    top: 359px;
+    width: 95px;
+    height: 92px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon4 {
+    left: 71.22%;
+    top: 586px;
+    width: 82px;
+    height: 92px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-icon5 {
+    left: 12.50%;
+    top: 700px;
+    width: 71px;
+    height: 92px;
+  }
+
+  /* Texts */
+  .dasktop-section-skill .skill-inner [class^="skill-text"] {
+    padding: 25px 50px 20px;
+  }
+
+  .dasktop-section-skill .skill-inner [class^="skill-text"] p {
+    font-size: 45px;
+    letter-spacing: -1.35px;
+    line-height: 1;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-1 {
+    left: 40.49%;
+    top: 69px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-2 {
+    left: 30.47%;
+    top: 181px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-3 {
+    left: 22.53%;
+    top: 296px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-4 {
+    left: 29.04%;
+    top: 415px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-5 {
+    left: 37.76%;
+    top: 521px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-6 {
+    left: 6.38%;
+    top: 594px;
+  }
+
+  .dasktop-section-skill .skill-inner .skill-text-7 {
+    left: 25.00%;
+    top: 727px;
+  }
+
+  /* ============================================
+     PROJECT : dasktop-section-project
+     ============================================ */
+  .dasktop-section-project {
+    padding-top: 160px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .dasktop-section-project .project-inner {
+    gap: 48px;
+  }
+
+  .dasktop-section-project .section-main-title .title-project {
+    font-size: 124px;
+    line-height: 1;
+    letter-spacing: -4.2px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title {
+    left: 256px;
+    padding: 30px 70px 20px;
+  }
+
+  .dasktop-section-project .section-main-title .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.2px;
+  }
+
+  .dasktop-section-project .section-text-box .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-project .section-text-box .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+
+  /* ============================================
+     TEAM PROJECT : dasktop-section-teamproject
+     ============================================ */
+  .dasktop-section-teamproject {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    gap: 40px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .teamproject-img-girl {
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .teamproject-img-girl img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .team-img-sun {
+    width: 100px;
+    height: 90px;
+    left: 70%;
+    right: auto;
+    top: -20px;
+  }
+
+  .dasktop-section-teamproject .teamproject-img .team-img-sun img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-teamproject .teamproject-box {
+    gap: 24px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .dasktop-section-teamproject .small-title-box {
+    padding: 60px 24px;
+    border-radius: 20px;
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-main-title p {
+    font-size: 52px;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-box {
+    width: 100%;
+  }
+
+  .dasktop-section-teamproject .small-title-box .small-sub-title p {
+    font-size: ;
+    line-height: 1.2;
+  }
+
+  .dasktop-section-teamproject .small-title-box .smaill-sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list {
+    width: 100%;
+    padding: 32px 24px;
+    gap: 32px;
+    border-radius: 20px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .left-box {
+    gap: 16px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title {
+    width: auto;
+    padding: 0;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .num-title p {
+    font-size: ;
+    line-height: 1;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .text-box {
+    gap: 12px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .title-box {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .project-name p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.72px;
+    text-align: left;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .big-caption p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .desc {
+    gap: 12px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .en-text p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.42px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .kr-text p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .caption p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .teamproject-img-list {
+    width: 100%;
+    height: auto;
+    position: relative;
+    right: auto;
+    bottom: auto;
+    align-items: center;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .teamproject-img-inner {
+    width: 60%;
+    height: 100%;
+    position: relative;
+  }
+
+  .dasktop-section-teamproject .teamproject-list .teamproject-img-inner img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  /* ============================================
+     UIUX : dasktop-section-uiux
+     ============================================ */
+  .dasktop-section-uiux {
+    padding-top: 100px;
+    padding-bottom: 80px;
+  }
+
+  .dasktop-section-uiux .uiux-inner {
+    gap: 64px;
+  }
+
+  .dasktop-section-uiux .small-title-box {
+    padding: 60px 24px;
+    gap: 16px;
+    border-radius: 20px;
+  }
+
+  .dasktop-section-uiux .small-main-title p {
+    font-size: 124px;
+    line-height: 1;
+  }
+
+  .dasktop-section-uiux .small-sub-box {
+    width: 100%;
+  }
+
+  .dasktop-section-uiux .small-sub-title p {
+    font-size: ;
+    line-height: 1.2;
+  }
+
+  .dasktop-section-uiux .smaill-sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.36px;
+  }
+
+  .dasktop-section-uiux .uiux-box {
+    gap: 24px;
+    flex-direction: column;
+  }
+
+  .dasktop-section-uiux .list {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 24px;
+  }
+
+  .dasktop-section-uiux .list-box {
+    width: 100%;
+    padding: 16px 0;
+    gap: 8px;
+    border-radius: 20px;
+  }
+
+  .dasktop-section-uiux .heart-box {
+    padding-right: 16px;
+  }
+
+  .dasktop-section-uiux .heart {
+    width: 16px;
+    height: 15px;
+  }
+
+  .dasktop-section-uiux .heart img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .dasktop-section-uiux .uiux-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-uiux .uiux-img-inner {
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-uiux .uiux-img-inner img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .dasktop-section-uiux .uiux-img-name {
+    padding: 0 16px;
+  }
+
+  .dasktop-section-uiux .img-name p {
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: -0.54px;
+  }
+
+  .dasktop-section-uiux .date p {
+    font-size: ;
+    line-height: 1.4;
+    letter-spacing: -0.36px;
+  }
+
+  /* ============================================
+     CONTACT : dasktop-section-contact
+     ============================================ */
+  .dasktop-section-contact {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .dasktop-section-contact .contact-inner {
+    gap: 64px;
+  }
+
+  .dasktop-section-contact .title-contact {
+    font-size: 124px;
+    line-height: 1;
+    letter-spacing: -4.2px;
+  }
+
+  .dasktop-section-contact .section-deco-title {
+    left: 478px;
+    top: -89px;
+    padding: 30px 70px 20px;
+    transform: rotate(16deg);
+  }
+
+  .dasktop-section-contact .section-deco-title p {
+    font-size: ;
+    line-height: 1;
+    letter-spacing: -1.2px;
+  }
+
+  .dasktop-section-contact .sub-title p {
+    font-size: clamp(32px, 5.08vw, 52px);
+    line-height: 1.2;
+  }
+
+  .dasktop-section-contact .sub-text p {
+    font-size: ;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+
+  .dasktop-section-contact .contact-tel {
+    width: 100%;
+    padding: 24px 20px 16px;
+  }
+
+  .dasktop-section-contact .contact-tel p {
+    font-size: ;
+    line-height: 1;
+  }
+}

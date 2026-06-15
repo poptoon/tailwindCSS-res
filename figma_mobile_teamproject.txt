@@ -1,0 +1,183 @@
+const imgTeamprojectImgGirl = "http://localhost:3845/assets/03bdebbc05b50bb3be88665ebc1ee2bcf7310964.png";
+const imgTeamImgSun = "http://localhost:3845/assets/7d9042083c5f275fbaec82f148d68f3d1065213e.png";
+const imgTeamprojectImg11 = "http://localhost:3845/assets/207c7493222053fd01fc340a27a68bcdb82d30d8.png";
+const imgTeamprojectImg21 = "http://localhost:3845/assets/e0250698d0b492a74b8f4c3d6668dda1e829d40a.png";
+const imgTeamprojectImg31 = "http://localhost:3845/assets/925cd00273e346a42dd5f60264888f26ec8ac748.png";
+
+export default function DasktopSectionTeamproject() {
+  return (
+    <div className="content-stretch flex flex-col gap-[80px] items-center relative size-full" data-node-id="42:444" data-name="dasktop-section-teamproject">
+      <div className="content-stretch flex gap-[10px] h-[927px] items-center justify-center overflow-clip py-[16px] relative shrink-0 w-full" data-node-id="42:445" data-name="teamproject-img">
+        <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-[781px]" data-node-id="42:446" data-name="teamproject-img-girl">
+          <div className="h-[595.391px] relative shrink-0 w-[781px]" data-node-id="42:447" data-name="teamproject-img-girl">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTeamprojectImgGirl} />
+          </div>
+        </div>
+        <div className="absolute h-[174.204px] left-[652px] top-0 w-[var(--width\/width-teamproject-sun,196px)]" data-node-id="42:448" data-name="team-img-sun">
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTeamImgSun} />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col gap-[var(--gap\/gap-teamproject-box,84px)] items-center py-[var(--padding\/padding-vertical-small-title-box,118px)] relative shrink-0 w-full" data-node-id="42:449" data-name="teamproject-box">
+        <div className="bg-[var(--color\/color-black,black)] content-stretch flex flex-col gap-[var(--gap\/gap-small-title-box,32px)] items-center py-[var(--padding\/padding-vertical-small-title-box,118px)] relative rounded-[var(--radius\/radius-small-title-box,34px)] shrink-0 w-[1440px]" data-node-id="42:450" data-name="small-title-box">
+          <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:451" data-name="small-main-title">
+            <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[127px] not-italic relative shrink-0 text-[color:var(--color\/color-white,white)] text-[length:var(--font\/font-small-main-title,100px)] text-center whitespace-nowrap" data-node-id="42:452">
+              Team Project
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--gap\/gap-small-sub-box,8px)] items-center relative shrink-0 w-[457px]" data-node-id="42:453" data-name="small-sub-box">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:454" data-name="small-sub-title">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-white,white)] text-[length:var(--font\/font-small-sub-tilte,24px)] text-center whitespace-nowrap" data-node-id="42:455" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{`K-brand renewal project in progress `}</p>
+            </div>
+            <div className="content-stretch flex gap-[var(--gap\/gap-small-sub-box,0px)] items-center justify-center relative shrink-0 w-full" data-node-id="42:456" data-name="smaill-sub-text">
+              <div className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[0] relative shrink-0 text-[color:var(--color\/color-white,white)] text-[length:var(--font\/font-small-sub-text,14px)] text-center tracking-[-0.42px] whitespace-nowrap" data-node-id="42:457">
+                <p className="leading-[1.1] mb-0 whitespace-pre">{`This is a UI/UX renewal project that identifies analyzes  `}</p>
+                <p className="leading-[1.1] whitespace-pre">user issues and redesigns the UI/UX.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[64px] items-center justify-center px-[var(--padding\/padding-horizontal-teamproject-list,80px)] py-[var(--padding\/padding-vertical-teamproject-list,57px)] relative rounded-[var(--radius\/radius-teamproject-list-box,30px)] shrink-0 w-[1440px]" data-node-id="42:458" data-name="teamproject-list">
+          <div className="content-stretch flex gap-[var(--gap\/gap-teamproject-left-box,28px)] items-start relative shrink-0 w-[547px]" data-node-id="42:459" data-name="left-box">
+            <div className="content-stretch flex items-center justify-center p-[10px] relative shrink-0 w-[161px]" data-node-id="42:460" data-name="num-title">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/martian-mono,'Martian_Mono:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-accent-main,#21a0aa)] text-[length:var(--font\/font-num-title,80px)] text-center whitespace-nowrap" data-node-id="42:461" style={{ fontVariationSettings: "'wdth' 100" }}>
+                01
+              </p>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--gap\/gap-teamproject-left-box-text-box,16px)] items-start relative shrink-0 w-[543px]" data-node-id="42:462" data-name="text-box">
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="42:463" data-name="title-box">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:464" data-name="project-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[normal] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-project-name,32px)] text-center tracking-[-0.96px] whitespace-nowrap" data-node-id="42:465">
+                    SM Entertainment
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:466" data-name="big-caption">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-big-caption,14px)] text-center tracking-[-0.7px] whitespace-nowrap" data-node-id="42:467">
+                    -Redisign Project
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-node-id="42:468" data-name="desc">
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:469" data-name="en-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-en-text,20px)] tracking-[-0.6px]" data-node-id="42:470">
+                    This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX.
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:471" data-name="kr-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-['Pretendard:Regular'] leading-[normal] min-w-px not-italic relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-kr-text,14px)] tracking-[-0.42px]" data-node-id="42:472">
+                    사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다.
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="42:473" data-name="caption">
+                <p className="[word-break:break-word] font-['Pretendard:Regular'] leading-[normal] not-italic relative shrink-0 text-[18px] text-[color:var(--color\/color-black,black)] tracking-[-0.54px] whitespace-nowrap" data-node-id="42:474">
+                  Team Project
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[367px] items-end overflow-clip relative shrink-0 w-[474px]" data-node-id="42:475" data-name="teamproject-img">
+            <div className="aspect-[474/367] relative shrink-0 w-full" data-node-id="42:476" data-name="teamproject-img-1 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTeamprojectImg11} />
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[64px] items-center justify-center px-[var(--padding\/padding-horizontal-teamproject-list,80px)] py-[var(--padding\/padding-vertical-teamproject-list,57px)] relative rounded-[var(--radius\/radius-teamproject-list-box,30px)] shrink-0 w-[1440px]" data-node-id="42:477" data-name="teamproject-list">
+          <div className="content-stretch flex gap-[var(--gap\/gap-teamproject-left-box,28px)] items-start relative shrink-0 w-[547px]" data-node-id="42:478" data-name="left-box">
+            <div className="content-stretch flex items-center justify-center p-[10px] relative shrink-0 w-[161px]" data-node-id="42:479" data-name="num-title">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/martian-mono,'Martian_Mono:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-accent-main,#21a0aa)] text-[length:var(--font\/font-num-title,80px)] text-center whitespace-nowrap" data-node-id="42:480" style={{ fontVariationSettings: "'wdth' 100" }}>
+                02
+              </p>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--gap\/gap-teamproject-left-box-text-box,16px)] items-start relative shrink-0 w-[543px]" data-node-id="42:481" data-name="text-box">
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="42:482" data-name="title-box">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:483" data-name="project-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[normal] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-project-name,32px)] text-center tracking-[-0.96px] whitespace-nowrap" data-node-id="42:484">
+                    SM Entertainment
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:485" data-name="big-caption">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-big-caption,14px)] text-center tracking-[-0.7px] whitespace-nowrap" data-node-id="42:486">
+                    -Redisign Project
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-node-id="42:487" data-name="desc">
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:488" data-name="en-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-en-text,20px)] tracking-[-0.6px]" data-node-id="42:489">
+                    This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX.
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:490" data-name="kr-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-['Pretendard:Regular'] leading-[normal] min-w-px not-italic relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-kr-text,14px)] tracking-[-0.42px]" data-node-id="42:491">
+                    사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다.
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="42:492" data-name="caption">
+                <p className="[word-break:break-word] font-['Pretendard:Regular'] leading-[normal] not-italic relative shrink-0 text-[18px] text-[color:var(--color\/color-black,black)] tracking-[-0.54px] whitespace-nowrap" data-node-id="42:493">
+                  Team Project
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[367px] items-end overflow-clip relative shrink-0 w-[474px]" data-node-id="42:494" data-name="teamproject-img">
+            <div className="h-[367px] relative shrink-0 w-[474px]" data-node-id="42:495" data-name="teamproject-img-2 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTeamprojectImg21} />
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[64px] items-center justify-center px-[var(--padding\/padding-horizontal-teamproject-list,80px)] py-[var(--padding\/padding-vertical-teamproject-list,57px)] relative rounded-[var(--radius\/radius-teamproject-list-box,30px)] shrink-0 w-[1440px]" data-node-id="42:496" data-name="teamproject-list">
+          <div className="content-stretch flex gap-[var(--gap\/gap-teamproject-left-box,28px)] items-start relative shrink-0 w-[547px]" data-node-id="42:497" data-name="left-box">
+            <div className="content-stretch flex items-center justify-center p-[10px] relative shrink-0 w-[161px]" data-node-id="42:498" data-name="num-title">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/martian-mono,'Martian_Mono:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-accent-main,#21a0aa)] text-[length:var(--font\/font-num-title,80px)] text-center whitespace-nowrap" data-node-id="42:499" style={{ fontVariationSettings: "'wdth' 100" }}>
+                03
+              </p>
+            </div>
+            <div className="content-stretch flex flex-col gap-[var(--gap\/gap-teamproject-left-box-text-box,16px)] items-start relative shrink-0 w-[543px]" data-node-id="42:500" data-name="text-box">
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="42:501" data-name="title-box">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:502" data-name="project-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[normal] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-project-name,32px)] text-center tracking-[-0.96px] whitespace-nowrap" data-node-id="42:503">
+                    SM Entertainment
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:504" data-name="big-caption">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-big-caption,14px)] text-center tracking-[-0.7px] whitespace-nowrap" data-node-id="42:505">
+                    -Redisign Project
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[16px] items-start relative shrink-0 w-full" data-node-id="42:506" data-name="desc">
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:507" data-name="en-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-en-text,20px)] tracking-[-0.6px]" data-node-id="42:508">
+                    This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX.
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:509" data-name="kr-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-['Pretendard:Regular'] leading-[normal] min-w-px not-italic relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-kr-text,14px)] tracking-[-0.42px]" data-node-id="42:510">
+                    사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다.
+                  </p>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="42:511" data-name="caption">
+                <p className="[word-break:break-word] font-['Pretendard:Regular'] leading-[normal] not-italic relative shrink-0 text-[18px] text-[color:var(--color\/color-black,black)] tracking-[-0.54px] whitespace-nowrap" data-node-id="42:512">
+                  Team Project
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-col h-[367px] items-end overflow-clip relative shrink-0 w-[474px]" data-node-id="42:513" data-name="teamproject-img">
+            <div className="h-[367px] relative shrink-0 w-[474px]" data-node-id="42:514" data-name="teamproject-img-3 1">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgTeamprojectImg31} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.Image assets are stored on a localhost server. Clients can use these images directly in code as a way to view the image assets the same way they would other remote servers. Images and SVGs will be stored as constants, e.g. const image = 'http://localhost:3845/assets/10c13ac1a228a365cb98a0064b1d5afbc84887b2.png' These constants will be used in the code as the source for the image, e.g. <img src={image} /> This is true for both images and SVGs, so you can use the same approach for both types of assets.IMPORTANT: After you call this tool, you MUST call get_screenshot to get a screenshot of the node for context.

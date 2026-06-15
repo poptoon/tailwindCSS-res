@@ -1,0 +1,1209 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <frame id="2:2" name="Dasktop" x="-13207" y="1391" width="1920" height="12614">
+    <frame id="19:393" name="dasktop-inner" x="90" y="0" width="1740" height="11535">
+      <frame id="6:389" name="dasktop-header" x="0" y="0" width="1740" height="72">
+        <frame id="6:363" name="logo" x="0" y="20" width="870" height="32">
+          <text id="6:362" name="logo" x="6" y="5" width="37" height="22" />
+        </frame>
+        <frame id="6:388" name="gnb" x="870" y="24.5" width="870" height="23">
+          <text id="6:365" name="Home" x="317" y="0" width="54" height="23" />
+          <text id="6:383" name="about" x="407" y="0" width="61" height="23" />
+          <text id="6:384" name="skill" x="504" y="0" width="51" height="23" />
+          <text id="6:385" name="project" x="591" y="0" width="77" height="23" />
+          <text id="6:386" name="uiux" x="704" y="0" width="47" height="23" />
+          <text id="6:387" name="contact" x="787" y="0" width="83" height="23" />
+        </frame>
+      </frame>
+      <frame id="16:8" name="dasktop-section-hero" x="0" y="72" width="1740" height="1188">
+        <frame id="16:7" name="hero-inner" x="0" y="48" width="1740" height="678">
+          <frame id="16:5" name="hero-main-title" x="0" y="0" width="873" height="678">
+            <text id="16:2" name="UI/UX FRONTEND INSTRUCTOR" x="0" y="132" width="1007" height="546" />
+          </frame>
+          <frame id="16:6" name="hero-sub-text" x="1242" y="266.5" width="498" height="145">
+            <text id="16:3" name="We train professionals by creating high-quality portfolios through practical training starting from the basics!" x="152" y="0" width="338" height="145" />
+          </frame>
+        </frame>
+        <frame id="16:16" name="hero-img" x="870" y="120" width="932" height="932">
+          <rounded-rectangle id="4:331" name="Vector" x="0" y="0" width="932" height="984" />
+        </frame>
+      </frame>
+      <frame id="17:114" name="dasktop-section-about" x="0" y="1260" width="1740" height="1253">
+        <frame id="17:115" name="about-inner" x="0" y="320" width="1740" height="773">
+          <frame id="17:116" name="section-main-title" x="654" y="0" width="432" height="245">
+            <text id="17:117" name="ME" x="0" y="0" width="432" height="245" />
+            <frame id="17:118" name="section-deco-title" x="-109" y="-63.641414642333984" width="351.1585873365402" height="182.53931149840355">
+              <text id="17:119" name="ABOUT" x="70" y="30" width="203.49922567605972" height="102.32766017317772" />
+            </frame>
+            <frame id="17:120" name="paper-airplane" x="365" y="195" width="133" height="100" />
+          </frame>
+          <frame id="17:123" name="abuot-main-text" x="0" y="325" width="1740" height="448">
+            <frame id="17:124" name="section-text-box" x="0" y="0" width="1740" height="206">
+              <frame id="17:125" name="sub-title" x="0" y="0" width="1740" height="154">
+                <text id="17:126" name="“UI/UX, FrontEnd [Practical + Lecture]” 25years of experience!" x="363.5" y="0" width="1013" height="154" />
+              </frame>
+              <frame id="17:127" name="sub-text" x="600.5" y="162" width="539" height="44">
+                <text id="17:128" name="“UI/UX, 프론트엔드[실무 + 강의]25년차! 최신 트렌드를 분석하여, 실무에서 인정받는 인재 양성을 목표로 열정을 다하는 강사 J.young입니다”" x="0" y="0" width="539" height="44" />
+              </frame>
+            </frame>
+            <frame id="17:129" name="about-buttom-box" x="404" y="278" width="932" height="170">
+              <frame id="17:130" name="edu-title" x="0" y="0" width="205" height="36">
+                <text id="17:131" name="Educational Goals" x="0" y="0" width="205" height="36" />
+              </frame>
+              <frame id="17:132" name="edu-text" x="271" y="0" width="661" height="170">
+                <frame id="17:133" name="edu-list" x="0" y="0" width="661" height="26">
+                  <frame id="17:134" name="check-icon" x="0" y="5.5" width="14" height="15">
+                    <vector id="17:135" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:2" name="edu-list-text" x="30" y="0" width="454" height="26">
+                    <text id="17:136" name="최신트렌드를 분석하여 내것화 시킬수 있는 UI디자이너" x="0" y="0" width="454" height="26" />
+                  </frame>
+                </frame>
+                <frame id="17:137" name="edu-list" x="0" y="36" width="661" height="26">
+                  <frame id="17:138" name="check-icon" x="0" y="5.5" width="14" height="15">
+                    <vector id="17:139" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:3" name="edu-list-text" x="30" y="0" width="540" height="26">
+                    <text id="17:140" name="사용자의 니즈와 문제를 도출하여 솔루션을 제시하는 UX디자이너" x="0" y="0" width="540" height="26" />
+                  </frame>
+                </frame>
+                <frame id="17:141" name="edu-list" x="0" y="72" width="661" height="26">
+                  <frame id="17:142" name="check-icon" x="0" y="5.5" width="14" height="15">
+                    <vector id="17:143" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:4" name="edu-list-text" x="30" y="0" width="634" height="26">
+                    <text id="17:144" name="html/css/js/react를 통한 최신 트렌드에 적합한 웹사이트를 구현하는 개발자" x="0" y="0" width="634" height="26" />
+                  </frame>
+                </frame>
+                <frame id="17:145" name="edu-list" x="0" y="108" width="661" height="26">
+                  <frame id="17:146" name="check-icon" x="0" y="5.5" width="14" height="15">
+                    <vector id="17:147" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:5" name="edu-list-text" x="30" y="0" width="489" height="26">
+                    <text id="17:148" name="면접관의 눈길을 사로잡는 포폴제작으로 합격하는 디자이너" x="0" y="0" width="489" height="26" />
+                  </frame>
+                </frame>
+                <frame id="17:149" name="edu-list" x="0" y="144" width="661" height="26">
+                  <frame id="17:150" name="check-icon" x="0" y="5.5" width="14" height="15">
+                    <vector id="17:151" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:6" name="edu-list-text" x="30" y="0" width="411" height="26">
+                    <text id="17:152" name="생성형AI로 업무 생산성과 효율을 극대화하는 인재" x="0" y="0" width="411" height="26" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="17:113" name="dasktop-section-skill" x="0" y="2513" width="1740" height="1771">
+        <frame id="17:93" name="Frame 1" x="10" y="200" width="1740" height="1371">
+          <frame id="4:314" name="skill-icon5" x="188" y="836" width="101" height="131" />
+          <frame id="4:309" name="skill-icon4" x="1279" y="946" width="123" height="138" />
+          <frame id="4:292" name="skill-icon3" x="413" y="519" width="144" height="139" />
+          <frame id="4:284" name="skill-icon2" x="1434" y="377" width="143" height="129" />
+          <frame id="4:279" name="skill-icon1" x="263" y="173" width="125" height="124" />
+          <frame id="17:92" name="skill-text-7" x="504" y="1221.4681396484375" width="772.054932653904" height="211.10372127592564">
+            <text id="17:85" name="VIBE CODING" x="100" y="40" width="568.4631683826447" height="137.7493858486414" />
+          </frame>
+          <frame id="17:91" name="skill-text-6" x="377.765380859375" y="927" width="895.898993730545" height="251.74794921278954">
+            <text id="17:84" name="GEMERATIVE AI" x="100" y="40" width="690.7129680812359" height="171.12151780724525" />
+          </frame>
+          <frame id="17:90" name="skill-text-5" x="602" y="786" width="675" height="160">
+            <text id="17:83" name="PORTFOLIO" x="100" y="40" width="475" height="100" />
+          </frame>
+          <frame id="17:89" name="skill-text-4" x="535" y="625.2378540039062" width="499.5124433040619" height="195.79812195897102">
+            <text id="17:82" name="REACT" x="100" y="40" width="295.6159905195236" height="121.14180591702461" />
+          </frame>
+          <frame id="17:88" name="skill-text-3" x="501.9693298339844" y="377" width="708.0494645237923" height="232.80809868127108">
+            <text id="17:81" name="JAVASCRIPT" x="100" y="40" width="502.81398490071297" height="151.9348456338048" />
+          </frame>
+          <frame id="17:87" name="skill-text-2" x="562.4583740234375" y="229.4907989501953" width="656.1047251820564" height="225.67765690386295">
+            <text id="17:80" name="HTML/CSS" x="100" y="40" width="450.9696822166443" height="145.30408300459385" />
+          </frame>
+          <frame id="17:86" name="skill-text-1" x="655" y="13" width="481" height="160">
+            <text id="17:79" name="UI/UX" x="100" y="40" width="281" height="100" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="17:78" name="dasktop-section-project" x="0" y="4284" width="1740" height="862">
+        <frame id="17:77" name="project-inner" x="0" y="315" width="1740" height="547">
+          <frame id="16:19" name="section-main-title" x="291.5" y="0" width="1157" height="245">
+            <text id="16:17" name="PROJECT" x="0" y="0" width="1157" height="245" />
+            <frame id="16:20" name="section-deco-title" x="-109" y="-48.34474563598633" width="417.41575157642365" height="197.83598348498344">
+              <text id="16:21" name="STUDENT" x="70" y="30" width="269.75638991594315" height="117.62433215975761" />
+            </frame>
+          </frame>
+          <frame id="17:30" name="section-text-box" x="0" y="341" width="1740" height="206">
+            <frame id="17:27" name="sub-title" x="0" y="0" width="1740" height="154">
+              <text id="16:26" name="This is a [team project + personal branding] portfolio of graduates." x="327" y="0" width="1086" height="154" />
+            </frame>
+            <frame id="17:29" name="sub-text" x="0" y="162" width="1740" height="44">
+              <text id="17:28" name="교육과정 기간에 진행해서 만든 수료생들의 팀프로젝트 + 퍼스널 브랜딩 포트폴리오입니다" x="662" y="0" width="416" height="44" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="18:235" name="dasktop-section-teamproject" x="0" y="5146" width="1740" height="3464">
+        <frame id="17:154" name="teamproject-img" x="0" y="0" width="1740" height="927">
+          <frame id="39:2" name="teamproject-img-girl" x="479.5" y="76" width="781" height="775">
+            <rounded-rectangle id="4:339" name="teamproject-img-girl" x="0" y="0" width="781" height="775" />
+          </frame>
+          <rounded-rectangle id="4:335" name="team-img-sun" x="1108" y="2.7284841053187847e-12" width="196" height="194" />
+        </frame>
+        <frame id="18:234" name="teamproject-box" x="0" y="1007" width="1740" height="2457">
+          <frame id="18:162" name="small-title-box" x="150" y="118" width="1440" height="481">
+            <frame id="18:161" name="small-main-title" x="0" y="118" width="1440" height="127">
+              <text id="17:155" name="Team Project" x="368" y="0" width="704" height="127" />
+            </frame>
+            <frame id="18:158" name="small-sub-box" x="491.5" y="277" width="457" height="86">
+              <frame id="18:159" name="small-sub-title" x="7" y="0" width="443" height="38">
+                <text id="17:156" name="K-brand renewal project in progress" x="0" y="0" width="443" height="38" />
+              </frame>
+              <frame id="18:160" name="smaill-sub-text" x="0" y="46" width="457" height="40">
+                <text id="18:157" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="-2" y="0" width="461" height="40" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="18:163" name="teamproject-list" x="150" y="683" width="1440" height="496">
+            <frame id="18:172" name="left-box" x="80" y="57" width="547" height="382">
+              <frame id="18:173" name="num-title" x="0" y="0" width="161" height="140">
+                <text id="18:174" name="01" x="10" y="10" width="141" height="120" />
+              </frame>
+              <frame id="18:192" name="text-box" x="0" y="168" width="543" height="214">
+                <frame id="18:176" name="title-box" x="0" y="0" width="543" height="51">
+                  <frame id="18:188" name="project-name" x="0" y="0" width="289" height="51">
+                    <text id="18:177" name="SM Entertainment" x="0" y="0" width="289" height="51" />
+                  </frame>
+                  <frame id="18:189" name="big-caption" x="402" y="14.5" width="141" height="22">
+                    <text id="18:180" name="-Redisign Project" x="0" y="0" width="141" height="22" />
+                  </frame>
+                </frame>
+                <frame id="18:184" name="desc" x="0" y="67" width="543" height="110">
+                  <frame id="18:190" name="en-text" x="0" y="0" width="543" height="52">
+                    <text id="18:185" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="-8" y="0" width="559" height="52" />
+                  </frame>
+                  <frame id="18:191" name="kr-text" x="0" y="68" width="543" height="42">
+                    <text id="18:186" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="543" height="42" />
+                  </frame>
+                </frame>
+                <frame id="18:178" name="caption" x="0" y="193" width="543" height="21">
+                  <text id="18:183" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="18:171" name="teamproject-img" x="886" y="64.5" width="474" height="367">
+              <rounded-rectangle id="4:336" name="teamproject-img-1 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+          <frame id="18:194" name="teamproject-list" x="150" y="1263" width="1440" height="496">
+            <frame id="18:195" name="left-box" x="80" y="57" width="547" height="382">
+              <frame id="18:196" name="num-title" x="0" y="0" width="161" height="140">
+                <text id="18:197" name="02" x="10" y="10" width="141" height="120" />
+              </frame>
+              <frame id="36:2" name="text-box" x="0" y="168" width="543" height="214">
+                <frame id="18:199" name="title-box" x="0" y="0" width="543" height="51">
+                  <frame id="18:200" name="project-name" x="0" y="0" width="289" height="51">
+                    <text id="18:201" name="SM Entertainment" x="0" y="0" width="289" height="51" />
+                  </frame>
+                  <frame id="18:202" name="big-caption" x="402" y="14.5" width="141" height="22">
+                    <text id="18:203" name="-Redisign Project" x="0" y="0" width="141" height="22" />
+                  </frame>
+                </frame>
+                <frame id="18:204" name="desc" x="0" y="67" width="543" height="110">
+                  <frame id="18:205" name="en-text" x="0" y="0" width="543" height="52">
+                    <text id="18:206" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="-8" y="0" width="559" height="52" />
+                  </frame>
+                  <frame id="18:207" name="kr-text" x="0" y="68" width="543" height="42">
+                    <text id="18:208" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="543" height="42" />
+                  </frame>
+                </frame>
+                <frame id="18:209" name="caption" x="0" y="193" width="543" height="21">
+                  <text id="18:210" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="18:211" name="teamproject-img" x="886" y="64.5" width="474" height="367">
+              <rounded-rectangle id="4:337" name="teamproject-img-2 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+          <frame id="18:213" name="teamproject-list" x="150" y="1843" width="1440" height="496">
+            <frame id="18:214" name="left-box" x="80" y="57" width="547" height="382">
+              <frame id="18:215" name="num-title" x="0" y="0" width="161" height="140">
+                <text id="18:216" name="03" x="10" y="10" width="141" height="120" />
+              </frame>
+              <frame id="36:3" name="text-box" x="0" y="168" width="543" height="214">
+                <frame id="18:218" name="title-box" x="0" y="0" width="543" height="51">
+                  <frame id="18:219" name="project-name" x="0" y="0" width="289" height="51">
+                    <text id="18:220" name="SM Entertainment" x="0" y="0" width="289" height="51" />
+                  </frame>
+                  <frame id="18:221" name="big-caption" x="402" y="14.5" width="141" height="22">
+                    <text id="18:222" name="-Redisign Project" x="0" y="0" width="141" height="22" />
+                  </frame>
+                </frame>
+                <frame id="18:223" name="desc" x="0" y="67" width="543" height="110">
+                  <frame id="18:224" name="en-text" x="0" y="0" width="543" height="52">
+                    <text id="18:225" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="-8" y="0" width="559" height="52" />
+                  </frame>
+                  <frame id="18:226" name="kr-text" x="0" y="68" width="543" height="42">
+                    <text id="18:227" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="543" height="42" />
+                  </frame>
+                </frame>
+                <frame id="18:228" name="caption" x="0" y="193" width="543" height="21">
+                  <text id="18:229" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="18:230" name="teamproject-img" x="886" y="64.5" width="474" height="367">
+              <rounded-rectangle id="4:338" name="teamproject-img-3 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="19:378" name="dasktop-section-uiux" x="0" y="8610" width="1740" height="2925">
+        <frame id="19:236" name="uiux-inner" x="0" y="320" width="1740" height="2365">
+          <frame id="19:237" name="small-title-box" x="150" y="0" width="1440" height="481">
+            <frame id="19:238" name="small-main-title" x="0" y="118" width="1440" height="127">
+              <text id="19:239" name="UIUX" x="550" y="0" width="340" height="127" />
+            </frame>
+            <frame id="19:240" name="small-sub-box" x="491.5" y="277" width="457" height="86">
+              <frame id="19:241" name="small-sub-title" x="0" y="0" width="457" height="38">
+                <text id="19:242" name="We designed the user experience" x="34.5" y="0" width="388" height="38" />
+              </frame>
+              <frame id="19:243" name="smaill-sub-text" x="0" y="46" width="457" height="40">
+                <text id="19:244" name="데스크 리서치를 통한 사용자의 니즈와 문제점을 파악하여 개선점을 도출한 UIUX process" x="19" y="0" width="419" height="40" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="19:377" name="uiux-box" x="150" y="791" width="1440" height="1574">
+            <frame id="19:321" name="list" x="0" y="0" width="1440" height="482">
+              <frame id="19:326" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="19:327" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="19:328" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="19:330" name="uiux-img-1" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="19:331" name="uiux-img-1" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="19:332" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="39:8" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="19:333" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="39:14" name="date" x="595" y="4" width="59" height="18">
+                    <text id="19:334" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="19:302" name="list-box" x="762" y="0" width="678" height="482">
+                <frame id="19:307" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="19:322" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="19:319" name="uiux-img-2" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="4:341" name="uiux-img-2" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="19:317" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="39:7" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="19:309" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="39:13" name="date" x="595" y="4" width="59" height="18">
+                    <text id="19:318" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="19:335" name="list" x="0" y="546" width="1440" height="482">
+              <frame id="19:336" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="19:337" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="19:338" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="19:340" name="uiux-img-3" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="19:354" name="uiux-img-3" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="19:342" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="39:6" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="19:343" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="39:12" name="date" x="595" y="4" width="59" height="18">
+                    <text id="19:344" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="19:345" name="list-box" x="762" y="0" width="678" height="482">
+                <frame id="19:346" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="19:347" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="19:349" name="uiux-img-4" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="19:356" name="uiux-img-4" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="19:351" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="39:5" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="19:352" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="39:11" name="date" x="595" y="4" width="59" height="18">
+                    <text id="19:353" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="19:358" name="list" x="0" y="1092" width="1440" height="482">
+              <frame id="19:359" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="19:360" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="19:361" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="19:363" name="uiux-img-5" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="4:344" name="uiux-img-5" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="19:365" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="39:4" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="19:366" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="39:10" name="date" x="595" y="4" width="59" height="18">
+                    <text id="19:367" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="19:368" name="list-box" x="762" y="0" width="678" height="482">
+                <frame id="19:369" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="19:370" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="19:372" name="uiux-img-6" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="4:345" name="uiux-img-6" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="19:374" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="39:3" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="19:375" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="39:9" name="date" x="595" y="4" width="59" height="18">
+                    <text id="19:376" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="19:379" name="dasktop-section-contact" x="0" y="11535" width="1920" height="1079">
+      <frame id="19:380" name="contact-inner" x="90" y="140" width="1740" height="799">
+        <frame id="19:381" name="section-main-title" x="291.5" y="0" width="1157" height="245">
+          <text id="19:382" name="CONTACT" x="0" y="0" width="1157" height="245" />
+          <frame id="19:383" name="section-deco-title" x="865.3203125" y="-130" width="254.29408311843872" height="169.9622903764248">
+            <text id="19:384" name="ME" x="70" y="30" width="105.93557864427567" height="83.30997571349144" />
+          </frame>
+        </frame>
+        <frame id="19:385" name="section-text-box" x="0" y="325" width="1740" height="206">
+          <frame id="19:386" name="sub-title" x="0" y="0" width="1740" height="154">
+            <text id="19:387" name="“Do you want to get a job at a large, solid company?”" x="420.5" y="0" width="899" height="154" />
+          </frame>
+          <frame id="19:388" name="sub-text" x="0" y="162" width="1740" height="44">
+            <text id="19:389" name="여러분의 잠재된 재능까지 끌어내어 최신트렌드에 맞는 포트폴리오로 웹전문가의 첫발을 딛을 수 있도록 J.young이 함께합니다." x="620.5" y="0" width="499" height="44" />
+          </frame>
+        </frame>
+        <frame id="19:392" name="contact-tel" x="467" y="611" width="806" height="188">
+          <text id="19:390" name="000 1234 5678" x="100" y="40" width="606" height="128" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="42:7" name="Tablet" x="-10987" y="1391" width="1024" height="13702">
+    <frame id="42:8" name="dasktop-inner" x="32" y="0" width="960" height="12722">
+      <frame id="42:9" name="dasktop-header" x="0" y="0" width="960" height="72">
+        <frame id="42:10" name="logo" x="0" y="20" width="480" height="32">
+          <text id="42:11" name="logo" x="6" y="5" width="37" height="22" />
+        </frame>
+        <frame id="42:12" name="gnb" x="480" y="26" width="480" height="20">
+          <text id="42:13" name="Home" x="-32" y="0" width="48" height="20" />
+          <text id="42:14" name="about" x="52" y="0" width="54" height="20" />
+          <text id="42:15" name="skill" x="142" y="0" width="46" height="20" />
+          <text id="42:16" name="project" x="224" y="0" width="69" height="20" />
+          <text id="42:17" name="uiux" x="329" y="0" width="42" height="20" />
+          <text id="42:18" name="contact" x="407" y="0" width="73" height="20" />
+        </frame>
+      </frame>
+      <frame id="42:19" name="dasktop-section-hero" x="0" y="72" width="960" height="1276">
+        <frame id="42:20" name="hero-inner" x="0" y="24" width="960" height="635">
+          <frame id="42:21" name="hero-main-title" x="0" y="0" width="960" height="471">
+            <text id="42:22" name="UI/UX FRONTEND INSTRUCTOR" x="0" y="24" width="829" height="447" />
+          </frame>
+          <frame id="42:23" name="hero-sub-text" x="0" y="490" width="960" height="145">
+            <text id="42:24" name="We train professionals by creating high-quality portfolios through practical training starting from the basics!" x="8" y="0" width="338" height="145" />
+          </frame>
+        </frame>
+        <frame id="42:25" name="hero-img" x="296" y="612" width="664" height="664">
+          <rounded-rectangle id="42:26" name="Vector" x="0" y="0" width="664" height="736" />
+        </frame>
+      </frame>
+      <frame id="42:27" name="dasktop-section-about" x="0" y="1348" width="960" height="1138">
+        <frame id="42:28" name="about-inner" x="0" y="320" width="960" height="658">
+          <frame id="42:29" name="section-main-title" x="264" y="0" width="432" height="180">
+            <text id="42:30" name="ME" x="0" y="0" width="432" height="180" />
+            <frame id="42:31" name="section-deco-title" x="-39" y="-42.56184387207031" width="256.04315036535263" height="142.13146179914474">
+              <text id="42:32" name="ABOUT" x="40" y="20" width="169.0955030322075" height="85.16057461500168" />
+            </frame>
+            <frame id="42:33" name="paper-airplane" x="365" y="195" width="133" height="100" />
+          </frame>
+          <frame id="42:36" name="abuot-main-text" x="0" y="244" width="960" height="414">
+            <frame id="42:37" name="section-text-box" x="0" y="0" width="960" height="182">
+              <frame id="42:38" name="sub-title" x="0" y="0" width="960" height="134">
+                <text id="42:39" name="“UI/UX, FrontEnd [Practical + Lecture]” 25years of experience!" x="41" y="0" width="878" height="134" />
+              </frame>
+              <frame id="42:40" name="sub-text" x="240" y="142" width="480" height="40">
+                <text id="42:41" name="“UI/UX, 프론트엔드[실무 + 강의]25년차! 최신 트렌드를 분석하여, 실무에서 인정받는 인재 양성을 목표로 열정을 다하는 강사 J.young입니다”" x="0" y="0" width="480" height="40" />
+              </frame>
+            </frame>
+            <frame id="42:42" name="about-buttom-box" x="35" y="254" width="890" height="160">
+              <frame id="42:43" name="edu-title" x="0" y="0" width="205" height="36">
+                <text id="42:44" name="Educational Goals" x="0" y="0" width="205" height="36" />
+              </frame>
+              <frame id="42:45" name="edu-text" x="229" y="0" width="661" height="160">
+                <frame id="42:46" name="edu-list" x="0" y="0" width="661" height="24">
+                  <frame id="42:47" name="check-icon" x="0" y="4.5" width="14" height="15">
+                    <vector id="42:48" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:49" name="edu-list-text" x="30" y="0" width="454" height="24">
+                    <text id="42:50" name="최신트렌드를 분석하여 내것화 시킬수 있는 UI디자이너" x="0" y="0" width="454" height="24" />
+                  </frame>
+                </frame>
+                <frame id="42:51" name="edu-list" x="0" y="34" width="661" height="24">
+                  <frame id="42:52" name="check-icon" x="0" y="4.5" width="14" height="15">
+                    <vector id="42:53" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:54" name="edu-list-text" x="30" y="0" width="540" height="24">
+                    <text id="42:55" name="사용자의 니즈와 문제를 도출하여 솔루션을 제시하는 UX디자이너" x="0" y="0" width="540" height="24" />
+                  </frame>
+                </frame>
+                <frame id="42:56" name="edu-list" x="0" y="68" width="661" height="24">
+                  <frame id="42:57" name="check-icon" x="0" y="4.5" width="14" height="15">
+                    <vector id="42:58" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:59" name="edu-list-text" x="30" y="0" width="634" height="24">
+                    <text id="42:60" name="html/css/js/react를 통한 최신 트렌드에 적합한 웹사이트를 구현하는 개발자" x="0" y="0" width="634" height="24" />
+                  </frame>
+                </frame>
+                <frame id="42:61" name="edu-list" x="0" y="102" width="661" height="24">
+                  <frame id="42:62" name="check-icon" x="0" y="4.5" width="14" height="15">
+                    <vector id="42:63" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:64" name="edu-list-text" x="30" y="0" width="489" height="24">
+                    <text id="42:65" name="면접관의 눈길을 사로잡는 포폴제작으로 합격하는 디자이너" x="0" y="0" width="489" height="24" />
+                  </frame>
+                </frame>
+                <frame id="42:66" name="edu-list" x="0" y="136" width="661" height="24">
+                  <frame id="42:67" name="check-icon" x="0" y="4.5" width="14" height="15">
+                    <vector id="42:68" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:69" name="edu-list-text" x="30" y="0" width="411" height="24">
+                    <text id="42:70" name="생성형AI로 업무 생산성과 효율을 극대화하는 인재" x="0" y="0" width="411" height="24" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:71" name="dasktop-section-skill" x="0" y="2486" width="960" height="1225">
+        <frame id="42:72" name="Frame 1" x="0" y="0" width="960" height="1225">
+          <frame id="42:73" name="skill-icon5" x="126" y="1017" width="77" height="100" />
+          <frame id="42:81" name="skill-icon4" x="737" y="807" width="89" height="100" />
+          <frame id="42:85" name="skill-icon3" x="159" y="580" width="104" height="100" />
+          <frame id="42:103" name="skill-icon2" x="764" y="318" width="111" height="100" />
+          <frame id="42:112" name="skill-icon1" x="201" y="66" width="101" height="100" />
+          <frame id="42:118" name="skill-text-7" x="240" y="1012.02099609375" width="539.8664957731962" height="140.7818031013012">
+            <text id="42:119" name="VIBE CODING" x="70" y="30" width="397.1498958468437" height="86.44060131907463" />
+          </frame>
+          <frame id="42:120" name="skill-text-6" x="116.0029296875" y="795" width="626.5947090908885" height="169.2830559387803">
+            <text id="42:121" name="GEMERATIVE AI" x="70" y="30" width="482.650140196085" height="109.86106885224581" />
+          </frame>
+          <frame id="42:122" name="skill-text-5" x="338" y="698" width="473" height="105">
+            <text id="42:123" name="PORTFOLIO" x="70" y="30" width="333" height="60" />
+          </frame>
+          <frame id="42:124" name="skill-text-4" x="303" y="577.34423828125" width="348.8407898247242" height="130.0557011961937">
+            <text id="42:125" name="REACT" x="70" y="30" width="205.8909534215927" height="74.80452901124954" />
+          </frame>
+          <frame id="42:126" name="skill-text-3" x="264.13671875" y="401" width="495.3893970772624" height="156.0581788495183">
+            <text id="42:127" name="JAVASCRIPT" x="70" y="30" width="351.4063864648342" height="96.46382198482752" />
+          </frame>
+          <frame id="42:128" name="skill-text-2" x="298.4580078125" y="276.51953125" width="458.4494959563017" height="151.00159004330635">
+            <text id="42:129" name="HTML/CSS" x="70" y="30" width="314.54453080892563" height="91.75619319081306" />
+          </frame>
+          <frame id="42:130" name="skill-text-1" x="391" y="118" width="337" height="105">
+            <text id="42:131" name="UI/UX" x="70" y="30" width="197" height="60" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:132" name="dasktop-section-project" x="0" y="3711" width="960" height="698">
+        <frame id="42:133" name="project-inner" x="0" y="240" width="960" height="458">
+          <frame id="42:134" name="section-main-title" x="-98.5" y="0" width="1157" height="180">
+            <text id="42:135" name="PROJECT" x="0" y="0" width="1157" height="180" />
+            <frame id="42:136" name="section-deco-title" x="112" y="-44.73963165283203" width="311.58224391937256" height="154.95367214083672">
+              <text id="42:137" name="STUDENT" x="40" y="20" width="224.63459658622742" height="97.98278495669365" />
+            </frame>
+          </frame>
+          <frame id="42:138" name="section-text-box" x="0" y="276" width="960" height="182">
+            <frame id="42:139" name="sub-title" x="0" y="0" width="960" height="134">
+              <text id="42:140" name="This is a [team project + personal branding] portfolio of graduates." x="9.5" y="0" width="941" height="134" />
+            </frame>
+            <frame id="42:141" name="sub-text" x="0" y="142" width="960" height="40">
+              <text id="42:142" name="교육과정 기간에 진행해서 만든 수료생들의 팀프로젝트 + 퍼스널 브랜딩 포트폴리오입니다" x="295" y="0" width="370" height="40" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:143" name="dasktop-section-teamproject" x="0" y="4409" width="960" height="4223">
+        <frame id="42:144" name="teamproject-img" x="0" y="0" width="960" height="927">
+          <frame id="42:145" name="teamproject-img-girl" x="105" y="91.38092041015625" width="750" height="744.2381591796875">
+            <rounded-rectangle id="42:146" name="teamproject-img-girl" x="0" y="0" width="750" height="744.2381591796875" />
+          </frame>
+          <rounded-rectangle id="42:147" name="team-img-sun" x="652" y="0" width="182" height="180.14285278320312" />
+        </frame>
+        <frame id="42:148" name="teamproject-box" x="0" y="1007" width="960" height="3216">
+          <frame id="42:149" name="small-title-box" x="0" y="90" width="960" height="414">
+            <frame id="42:150" name="small-main-title" x="0" y="90" width="960" height="127">
+              <text id="42:151" name="Team Project" x="160" y="0" width="640" height="127" />
+            </frame>
+            <frame id="42:152" name="small-sub-box" x="251.5" y="245" width="457" height="79">
+              <frame id="42:153" name="small-sub-title" x="21.5" y="0" width="414" height="36">
+                <text id="42:154" name="K-brand renewal project in progress" x="0" y="0" width="414" height="36" />
+              </frame>
+              <frame id="42:155" name="smaill-sub-text" x="0" y="43" width="457" height="36">
+                <text id="42:156" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="23.5" y="0" width="410" height="36" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="42:157" name="teamproject-list" x="0" y="568" width="960" height="810">
+            <frame id="42:158" name="left-box" x="77.5" y="90" width="805" height="199">
+              <frame id="42:159" name="num-title" x="0" y="0" width="161" height="128">
+                <text id="42:160" name="01" x="17" y="10" width="127" height="108" />
+              </frame>
+              <frame id="42:161" name="text-box" x="197" y="0" width="633" height="199">
+                <frame id="42:162" name="title-box" x="0" y="0" width="633" height="46">
+                  <frame id="42:163" name="project-name" x="0" y="0" width="260" height="46">
+                    <text id="42:164" name="SM Entertainment" x="0" y="0" width="260" height="46" />
+                  </frame>
+                  <frame id="42:165" name="big-caption" x="508" y="13" width="125" height="20">
+                    <text id="42:166" name="-Redisign Project" x="0" y="0" width="125" height="20" />
+                  </frame>
+                </frame>
+                <frame id="42:167" name="desc" x="0" y="61" width="633" height="102">
+                  <frame id="42:168" name="en-text" x="0" y="0" width="633" height="48">
+                    <text id="42:169" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="0" y="0" width="633" height="48" />
+                  </frame>
+                  <frame id="42:170" name="kr-text" x="0" y="64" width="633" height="38">
+                    <text id="42:171" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="633" height="38" />
+                  </frame>
+                </frame>
+                <frame id="42:172" name="caption" x="0" y="178" width="633" height="21">
+                  <text id="42:173" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:174" name="teamproject-img" x="243" y="353" width="474" height="367">
+              <rounded-rectangle id="42:175" name="teamproject-img-1 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+          <frame id="42:176" name="teamproject-list" x="0" y="1442" width="960" height="810">
+            <frame id="42:177" name="left-box" x="77.5" y="90" width="805" height="199">
+              <frame id="42:178" name="num-title" x="0" y="0" width="161" height="128">
+                <text id="42:179" name="02" x="17" y="10" width="127" height="108" />
+              </frame>
+              <frame id="42:180" name="text-box" x="197" y="0" width="633" height="199">
+                <frame id="42:181" name="title-box" x="0" y="0" width="633" height="46">
+                  <frame id="42:182" name="project-name" x="0" y="0" width="260" height="46">
+                    <text id="42:183" name="SM Entertainment" x="0" y="0" width="260" height="46" />
+                  </frame>
+                  <frame id="42:184" name="big-caption" x="508" y="13" width="125" height="20">
+                    <text id="42:185" name="-Redisign Project" x="0" y="0" width="125" height="20" />
+                  </frame>
+                </frame>
+                <frame id="42:186" name="desc" x="0" y="61" width="633" height="102">
+                  <frame id="42:187" name="en-text" x="0" y="0" width="633" height="48">
+                    <text id="42:188" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="0" y="0" width="633" height="48" />
+                  </frame>
+                  <frame id="42:189" name="kr-text" x="0" y="64" width="633" height="38">
+                    <text id="42:190" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="633" height="38" />
+                  </frame>
+                </frame>
+                <frame id="42:191" name="caption" x="0" y="178" width="633" height="21">
+                  <text id="42:192" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:193" name="teamproject-img" x="243" y="353" width="474" height="367">
+              <rounded-rectangle id="42:194" name="teamproject-img-2 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+          <frame id="42:195" name="teamproject-list" x="0" y="2316" width="960" height="810">
+            <frame id="42:196" name="left-box" x="77.5" y="90" width="805" height="199">
+              <frame id="42:197" name="num-title" x="0" y="0" width="161" height="128">
+                <text id="42:198" name="03" x="17" y="10" width="127" height="108" />
+              </frame>
+              <frame id="42:199" name="text-box" x="197" y="0" width="633" height="199">
+                <frame id="42:200" name="title-box" x="0" y="0" width="633" height="46">
+                  <frame id="42:201" name="project-name" x="0" y="0" width="260" height="46">
+                    <text id="42:202" name="SM Entertainment" x="0" y="0" width="260" height="46" />
+                  </frame>
+                  <frame id="42:203" name="big-caption" x="508" y="13" width="125" height="20">
+                    <text id="42:204" name="-Redisign Project" x="0" y="0" width="125" height="20" />
+                  </frame>
+                </frame>
+                <frame id="42:205" name="desc" x="0" y="61" width="633" height="102">
+                  <frame id="42:206" name="en-text" x="0" y="0" width="633" height="48">
+                    <text id="42:207" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="0" y="0" width="633" height="48" />
+                  </frame>
+                  <frame id="42:208" name="kr-text" x="0" y="64" width="633" height="38">
+                    <text id="42:209" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="633" height="38" />
+                  </frame>
+                </frame>
+                <frame id="42:210" name="caption" x="0" y="178" width="633" height="21">
+                  <text id="42:211" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:212" name="teamproject-img" x="243" y="353" width="474" height="367">
+              <rounded-rectangle id="42:213" name="teamproject-img-3 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:214" name="dasktop-section-uiux" x="0" y="8632" width="960" height="4090">
+        <frame id="42:215" name="uiux-inner" x="0" y="160" width="960" height="3770">
+          <frame id="42:216" name="small-title-box" x="0" y="0" width="960" height="414">
+            <frame id="42:217" name="small-main-title" x="0" y="90" width="960" height="127">
+              <text id="42:218" name="UIUX" x="325.5" y="0" width="309" height="127" />
+            </frame>
+            <frame id="42:219" name="small-sub-box" x="251.5" y="245" width="457" height="79">
+              <frame id="42:220" name="small-sub-title" x="0" y="0" width="457" height="36">
+                <text id="42:221" name="We designed the user experience" x="47.5" y="0" width="362" height="36" />
+              </frame>
+              <frame id="42:222" name="smaill-sub-text" x="0" y="43" width="457" height="36">
+                <text id="42:223" name="데스크 리서치를 통한 사용자의 니즈와 문제점을 파악하여 개선점을 도출한 UIUX process" x="42.5" y="0" width="372" height="36" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="42:224" name="uiux-box" x="136.5" y="574" width="687" height="3196">
+            <frame id="42:225" name="list" x="0" y="0" width="687" height="1028">
+              <frame id="42:226" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="42:227" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:228" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:230" name="uiux-img-1" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:231" name="uiux-img-1" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:232" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:233" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="42:234" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:235" name="date" x="595" y="4" width="59" height="18">
+                    <text id="42:236" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="42:237" name="list-box" x="0" y="546" width="678" height="482">
+                <frame id="42:238" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:239" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:241" name="uiux-img-2" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:242" name="uiux-img-2" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:243" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:244" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="42:245" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:246" name="date" x="595" y="4" width="59" height="18">
+                    <text id="42:247" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:248" name="list" x="0" y="1084" width="687" height="1028">
+              <frame id="42:249" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="42:250" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:251" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:253" name="uiux-img-3" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:254" name="uiux-img-3" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:255" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:256" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="42:257" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:258" name="date" x="595" y="4" width="59" height="18">
+                    <text id="42:259" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="42:260" name="list-box" x="0" y="546" width="678" height="482">
+                <frame id="42:261" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:262" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:264" name="uiux-img-4" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:265" name="uiux-img-4" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:266" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:267" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="42:268" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:269" name="date" x="595" y="4" width="59" height="18">
+                    <text id="42:270" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:271" name="list" x="0" y="2168" width="687" height="1028">
+              <frame id="42:272" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="42:273" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:274" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:276" name="uiux-img-5" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:277" name="uiux-img-5" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:278" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:279" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="42:280" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:281" name="date" x="595" y="4" width="59" height="18">
+                    <text id="42:282" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="42:283" name="list-box" x="0" y="546" width="678" height="482">
+                <frame id="42:284" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:285" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:287" name="uiux-img-6" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:288" name="uiux-img-6" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:289" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:290" name="img-name" x="24" y="0" width="188" height="26">
+                    <text id="42:291" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:292" name="date" x="595" y="4" width="59" height="18">
+                    <text id="42:293" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="42:294" name="dasktop-section-contact" x="0" y="12722" width="1024" height="980">
+      <frame id="42:295" name="contact-inner" x="32" y="140" width="960" height="700">
+        <frame id="42:296" name="section-main-title" x="-98.5" y="0" width="1157" height="180">
+          <text id="42:297" name="CONTACT" x="153.5" y="0" width="850" height="180" />
+          <frame id="42:298" name="section-deco-title" x="859.8075561523438" y="-130" width="175.72544753551483" height="129.7886173427105">
+            <text id="42:299" name="ME" x="40" y="20" width="87.79901802539825" height="69.28716108202934" />
+          </frame>
+        </frame>
+        <frame id="42:300" name="section-text-box" x="0" y="260" width="960" height="182">
+          <frame id="42:301" name="sub-title" x="0" y="0" width="960" height="134">
+            <text id="42:302" name="“Do you want to get a job at a large, solid company?”" x="90.5" y="0" width="779" height="134" />
+          </frame>
+          <frame id="42:303" name="sub-text" x="0" y="142" width="960" height="40">
+            <text id="42:304" name="여러분의 잠재된 재능까지 끌어내어 최신트렌드에 맞는 포트폴리오로 웹전문가의 첫발을 딛을 수 있도록 J.young이 함께합니다." x="258" y="0" width="444" height="40" />
+          </frame>
+        </frame>
+        <frame id="42:305" name="contact-tel" x="97" y="522" width="766" height="178">
+          <text id="42:306" name="000 1234 5678" x="80" y="35" width="606" height="128" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="42:308" name="Mobile" x="-9663" y="1391" width="768" height="12433.75">
+    <frame id="42:309" name="dasktop-inner" x="24" y="0" width="720" height="11556.75">
+      <frame id="42:310" name="dasktop-header" x="0" y="0" width="720" height="72">
+        <frame id="42:311" name="logo" x="0" y="20" width="696" height="32">
+          <text id="42:312" name="logo" x="6" y="5" width="37" height="22" />
+        </frame>
+        <frame id="43:613" name="memu" x="696" y="24" width="24" height="24">
+          <frame id="43:609" name="menu-open" x="0" y="0" width="24" height="24" />
+        </frame>
+      </frame>
+      <frame id="42:320" name="dasktop-section-hero" x="0" y="72" width="720" height="1313">
+        <frame id="42:321" name="hero-inner" x="0" y="16" width="720" height="486">
+          <frame id="42:322" name="hero-main-title" x="0" y="0" width="720" height="325">
+            <text id="42:323" name="UI/UX FRONTEND INSTRUCTOR" x="0" y="16" width="574" height="309" />
+          </frame>
+          <frame id="42:324" name="hero-sub-text" x="0" y="341" width="720" height="145">
+            <text id="42:325" name="We train professionals by creating high-quality portfolios through practical training starting from the basics!" x="8" y="0" width="338" height="145" />
+          </frame>
+        </frame>
+        <frame id="42:326" name="hero-img" x="56" y="649" width="659" height="659">
+          <rounded-rectangle id="42:327" name="Vector" x="0" y="0" width="659" height="696" />
+        </frame>
+      </frame>
+      <frame id="42:328" name="dasktop-section-about" x="0" y="1385" width="720" height="857">
+        <frame id="42:329" name="about-inner" x="0" y="180" width="720" height="501">
+          <frame id="42:330" name="section-main-title" x="144" y="0" width="432" height="140">
+            <text id="42:331" name="ME" x="0" y="0" width="432" height="140" />
+            <frame id="42:332" name="section-deco-title" x="36" y="-38.76025390625" width="220.36428719758987" height="115.44562667608261">
+              <text id="42:333" name="ABOUT" x="40" y="20" width="135.66615045070648" height="68.21844011545181" />
+            </frame>
+            <frame id="42:334" name="paper-airplane" x="307" y="95" width="133" height="100" />
+          </frame>
+          <frame id="42:337" name="abuot-main-text" x="0" y="168" width="720" height="333">
+            <frame id="42:338" name="section-text-box" x="0" y="0" width="720" height="124">
+              <frame id="42:339" name="sub-title" x="0" y="0" width="720" height="82">
+                <text id="42:340" name="“UI/UX, FrontEnd [Practical + Lecture]” 25years of experience!" x="89.5" y="0" width="541" height="82" />
+              </frame>
+              <frame id="42:341" name="sub-text" x="150" y="90" width="420" height="34">
+                <text id="42:342" name="“UI/UX, 프론트엔드[실무 + 강의]25년차! 최신 트렌드를 분석하여, 실무에서 인정받는 인재 양성을 목표로 열정을 다하는 강사 J.young입니다”" x="0" y="0" width="420" height="34" />
+              </frame>
+            </frame>
+            <frame id="42:343" name="about-buttom-box" x="29.5" y="188" width="661" height="145">
+              <frame id="42:344" name="edu-title" x="242.5" y="0" width="176" height="31">
+                <text id="42:345" name="Educational Goals" x="0" y="0" width="176" height="31" />
+              </frame>
+              <frame id="42:346" name="edu-text" x="0" y="55" width="661" height="90">
+                <frame id="42:347" name="edu-list" x="0" y="0" width="661" height="21">
+                  <frame id="42:348" name="check-icon" x="0" y="3" width="14" height="15">
+                    <vector id="42:349" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:350" name="edu-list-text" x="30" y="0" width="454" height="21">
+                    <text id="42:351" name="최신트렌드를 분석하여 내것화 시킬수 있는 UI디자이너" x="0" y="0" width="454" height="21" />
+                  </frame>
+                </frame>
+                <frame id="42:352" name="edu-list" x="0" y="31" width="661" height="21">
+                  <frame id="42:353" name="check-icon" x="0" y="3" width="14" height="15">
+                    <vector id="42:354" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:355" name="edu-list-text" x="30" y="0" width="540" height="21">
+                    <text id="42:356" name="사용자의 니즈와 문제를 도출하여 솔루션을 제시하는 UX디자이너" x="0" y="0" width="540" height="21" />
+                  </frame>
+                </frame>
+                <frame id="42:357" name="edu-list" x="0" y="62" width="661" height="21">
+                  <frame id="42:358" name="check-icon" x="0" y="3" width="14" height="15">
+                    <vector id="42:359" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:360" name="edu-list-text" x="30" y="0" width="634" height="21">
+                    <text id="42:361" name="html/css/js/react를 통한 최신 트렌드에 적합한 웹사이트를 구현하는 개발자" x="0" y="0" width="634" height="21" />
+                  </frame>
+                </frame>
+                <frame id="42:362" name="edu-list" x="0" y="93" width="661" height="21">
+                  <frame id="42:363" name="check-icon" x="0" y="3" width="14" height="15">
+                    <vector id="42:364" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:365" name="edu-list-text" x="30" y="0" width="489" height="21">
+                    <text id="42:366" name="면접관의 눈길을 사로잡는 포폴제작으로 합격하는 디자이너" x="0" y="0" width="489" height="21" />
+                  </frame>
+                </frame>
+                <frame id="42:367" name="edu-list" x="0" y="124" width="661" height="21">
+                  <frame id="42:368" name="check-icon" x="0" y="3" width="14" height="15">
+                    <vector id="42:369" name="Vector" x="0" y="0" width="15.99996566772461" height="15.014250755310059" />
+                  </frame>
+                  <frame id="42:370" name="edu-list-text" x="30" y="0" width="411" height="21">
+                    <text id="42:371" name="생성형AI로 업무 생산성과 효율을 극대화하는 인재" x="0" y="0" width="411" height="21" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:372" name="dasktop-section-skill" x="0" y="2242" width="720" height="1198.75">
+        <frame id="42:373" name="Frame 1" x="0" y="140" width="720" height="918.75">
+          <frame id="42:374" name="skill-icon5" x="96" y="700" width="71" height="92" />
+          <frame id="42:382" name="skill-icon4" x="547" y="586" width="82" height="92" />
+          <frame id="42:386" name="skill-icon3" x="129" y="359" width="95" height="92" />
+          <frame id="42:404" name="skill-icon2" x="526" y="209" width="102" height="92" />
+          <frame id="42:413" name="skill-icon1" x="155" y="61" width="93" height="92" />
+          <frame id="42:419" name="skill-text-7" x="192" y="750.8115234375" width="358.26692977547646" height="113.60661701858044">
+            <text id="42:420" name="VIBE CODING" x="50" y="25" width="255.45922295749187" height="61.963614389300346" />
+          </frame>
+          <frame id="42:421" name="skill-text-6" x="58.4306640625" y="594" width="415.18450216948986" height="132.2562809586525">
+            <text id="42:422" name="GEMERATIVE AI" x="50" y="25" width="311.0197346433997" height="77.02563974261284" />
+          </frame>
+          <frame id="42:423" name="skill-text-5" x="290" y="521" width="314" height="90">
+            <text id="42:424" name="PORTFOLIO" x="50" y="25" width="214" height="45" />
+          </frame>
+          <frame id="42:425" name="skill-text-4" x="223" y="432.04443359375" width="236.0371568799019" height="106.79702013731003">
+            <text id="42:426" name="REACT" x="50" y="25" width="132.97733321785927" height="54.5101073384285" />
+          </frame>
+          <frame id="42:427" name="skill-text-3" x="182.5458984375" y="296" width="330.7234973758459" height="123.74922028928995">
+            <text id="42:428" name="JAVASCRIPT" x="50" y="25" width="226.51488318294287" height="68.39719510823488" />
+          </frame>
+          <frame id="42:429" name="skill-text-2" x="234.4580078125" y="211.997802734375" width="307.7025644481182" height="120.56036084890366">
+            <text id="42:430" name="HTML/CSS" x="50" y="25" width="203.58286760747433" height="65.45409828424454" />
+          </frame>
+          <frame id="42:431" name="skill-text-1" x="311" y="69" width="227" height="90">
+            <text id="42:432" name="UI/UX" x="50" y="25" width="127" height="45" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:433" name="dasktop-section-project" x="0" y="3440.75" width="720" height="440">
+        <frame id="42:434" name="project-inner" x="0" y="80" width="720" height="360">
+          <frame id="42:435" name="section-main-title" x="-218.5" y="0" width="1157" height="140">
+            <text id="42:436" name="PROJECT" x="0" y="0" width="1157" height="140" />
+            <frame id="42:437" name="section-deco-title" x="256" y="-54.41259765625" width="265.1853100657463" height="125.79337537288666">
+              <text id="42:438" name="STUDENT" x="40" y="20" width="180.48717331886292" height="78.56618881225586" />
+            </frame>
+          </frame>
+          <frame id="42:439" name="section-text-box" x="0" y="236" width="720" height="124">
+            <frame id="42:440" name="sub-title" x="0" y="0" width="720" height="82">
+              <text id="42:441" name="This is a [team project + personal branding] portfolio of graduates." x="70.5" y="0" width="579" height="82" />
+            </frame>
+            <frame id="42:442" name="sub-text" x="0" y="90" width="720" height="34">
+              <text id="42:443" name="교육과정 기간에 진행해서 만든 수료생들의 팀프로젝트 + 퍼스널 브랜딩 포트폴리오입니다" x="198" y="0" width="324" height="34" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:444" name="dasktop-section-teamproject" x="0" y="3880.75" width="720" height="3810">
+        <frame id="42:445" name="teamproject-img" x="0" y="0" width="720" height="927">
+          <frame id="42:446" name="teamproject-img-girl" x="60" y="165.80474853515625" width="600" height="595.3905029296875">
+            <rounded-rectangle id="42:447" name="teamproject-img-girl" x="0" y="0" width="600" height="595.3905029296875" />
+          </frame>
+          <rounded-rectangle id="42:448" name="team-img-sun" x="652" y="0" width="176" height="174.20407104492188" />
+        </frame>
+        <frame id="42:449" name="teamproject-box" x="0" y="1007" width="720" height="2803">
+          <frame id="42:450" name="small-title-box" x="0" y="60" width="720" height="334">
+            <frame id="42:451" name="small-main-title" x="0" y="60" width="720" height="127">
+              <text id="42:452" name="Team Project" x="93" y="0" width="534" height="127" />
+            </frame>
+            <frame id="42:453" name="small-sub-box" x="131.5" y="207" width="457" height="67">
+              <frame id="42:454" name="small-sub-title" x="51" y="0" width="355" height="31">
+                <text id="42:455" name="K-brand renewal project in progress" x="0" y="0" width="355" height="31" />
+              </frame>
+              <frame id="42:456" name="smaill-sub-text" x="0" y="37" width="457" height="30">
+                <text id="42:457" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="49" y="0" width="359" height="30" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="42:458" name="teamproject-list" x="0" y="442" width="720" height="735">
+            <frame id="42:459" name="left-box" x="50" y="60" width="620" height="184">
+              <frame id="42:460" name="num-title" x="0" y="0" width="161" height="116">
+                <text id="42:461" name="01" x="24" y="10" width="113" height="96" />
+              </frame>
+              <frame id="42:462" name="text-box" x="189" y="0" width="450" height="184">
+                <frame id="42:463" name="title-box" x="0" y="0" width="450" height="41">
+                  <frame id="42:464" name="project-name" x="0" y="0" width="231" height="41">
+                    <text id="42:465" name="SM Entertainment" x="0" y="0" width="231" height="41" />
+                  </frame>
+                  <frame id="42:466" name="big-caption" x="340" y="12" width="110" height="17">
+                    <text id="42:467" name="-Redisign Project" x="0" y="0" width="110" height="17" />
+                  </frame>
+                </frame>
+                <frame id="42:468" name="desc" x="0" y="55" width="450" height="94">
+                  <frame id="42:469" name="en-text" x="0" y="0" width="450" height="44">
+                    <text id="42:470" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="0" y="0" width="450" height="44" />
+                  </frame>
+                  <frame id="42:471" name="kr-text" x="0" y="60" width="450" height="34">
+                    <text id="42:472" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="450" height="34" />
+                  </frame>
+                </frame>
+                <frame id="42:473" name="caption" x="0" y="163" width="450" height="21">
+                  <text id="42:474" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:475" name="teamproject-img" x="123" y="308" width="474" height="367">
+              <rounded-rectangle id="42:476" name="teamproject-img-1 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+          <frame id="42:477" name="teamproject-list" x="0" y="1225" width="720" height="735">
+            <frame id="42:478" name="left-box" x="50" y="60" width="620" height="184">
+              <frame id="42:479" name="num-title" x="0" y="0" width="161" height="116">
+                <text id="42:480" name="02" x="24" y="10" width="113" height="96" />
+              </frame>
+              <frame id="42:481" name="text-box" x="189" y="0" width="450" height="184">
+                <frame id="42:482" name="title-box" x="0" y="0" width="450" height="41">
+                  <frame id="42:483" name="project-name" x="0" y="0" width="231" height="41">
+                    <text id="42:484" name="SM Entertainment" x="0" y="0" width="231" height="41" />
+                  </frame>
+                  <frame id="42:485" name="big-caption" x="340" y="12" width="110" height="17">
+                    <text id="42:486" name="-Redisign Project" x="0" y="0" width="110" height="17" />
+                  </frame>
+                </frame>
+                <frame id="42:487" name="desc" x="0" y="55" width="450" height="94">
+                  <frame id="42:488" name="en-text" x="0" y="0" width="450" height="44">
+                    <text id="42:489" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="0" y="0" width="450" height="44" />
+                  </frame>
+                  <frame id="42:490" name="kr-text" x="0" y="60" width="450" height="34">
+                    <text id="42:491" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="450" height="34" />
+                  </frame>
+                </frame>
+                <frame id="42:492" name="caption" x="0" y="163" width="450" height="21">
+                  <text id="42:493" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:494" name="teamproject-img" x="123" y="308" width="474" height="367">
+              <rounded-rectangle id="42:495" name="teamproject-img-2 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+          <frame id="42:496" name="teamproject-list" x="0" y="2008" width="720" height="735">
+            <frame id="42:497" name="left-box" x="50" y="60" width="620" height="184">
+              <frame id="42:498" name="num-title" x="0" y="0" width="161" height="116">
+                <text id="42:499" name="03" x="24" y="10" width="113" height="96" />
+              </frame>
+              <frame id="42:500" name="text-box" x="189" y="0" width="450" height="184">
+                <frame id="42:501" name="title-box" x="0" y="0" width="450" height="41">
+                  <frame id="42:502" name="project-name" x="0" y="0" width="231" height="41">
+                    <text id="42:503" name="SM Entertainment" x="0" y="0" width="231" height="41" />
+                  </frame>
+                  <frame id="42:504" name="big-caption" x="340" y="12" width="110" height="17">
+                    <text id="42:505" name="-Redisign Project" x="0" y="0" width="110" height="17" />
+                  </frame>
+                </frame>
+                <frame id="42:506" name="desc" x="0" y="55" width="450" height="94">
+                  <frame id="42:507" name="en-text" x="0" y="0" width="450" height="44">
+                    <text id="42:508" name="This is a UI/UX renewal project that identifies analyzes user issues and redesigns the UI/UX." x="0" y="0" width="450" height="44" />
+                  </frame>
+                  <frame id="42:509" name="kr-text" x="0" y="60" width="450" height="34">
+                    <text id="42:510" name="사용자 문제를 분석 파악하여 사용자 문제 해결 방안을 제시한 UI/UX를 재설계한 UI/UX 리뉴얼 프로젝트입니다." x="0" y="0" width="450" height="34" />
+                  </frame>
+                </frame>
+                <frame id="42:511" name="caption" x="0" y="163" width="450" height="21">
+                  <text id="42:512" name="Team Project" x="0" y="0" width="100" height="21" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:513" name="teamproject-img" x="123" y="308" width="474" height="367">
+              <rounded-rectangle id="42:514" name="teamproject-img-3 1" x="0" y="0" width="474" height="367" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="42:515" name="dasktop-section-uiux" x="0" y="7690.75" width="720" height="3866">
+        <frame id="42:516" name="uiux-inner" x="0" y="160" width="720" height="3586">
+          <frame id="42:517" name="small-title-box" x="0" y="0" width="720" height="334">
+            <frame id="42:518" name="small-main-title" x="0" y="60" width="720" height="127">
+              <text id="42:519" name="UIUX" x="231.5" y="0" width="257" height="127" />
+            </frame>
+            <frame id="42:520" name="small-sub-box" x="131.5" y="207" width="457" height="67">
+              <frame id="42:521" name="small-sub-title" x="0" y="0" width="457" height="31">
+                <text id="42:522" name="We designed the user experience" x="73.5" y="0" width="310" height="31" />
+              </frame>
+              <frame id="42:523" name="smaill-sub-text" x="0" y="37" width="457" height="30">
+                <text id="42:524" name="데스크 리서치를 통한 사용자의 니즈와 문제점을 파악하여 개선점을 도출한 UIUX process" x="65.5" y="0" width="326" height="30" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="42:525" name="uiux-box" x="22.5" y="454" width="675" height="3132">
+            <frame id="42:526" name="list" x="-1.5" y="0" width="678" height="1012">
+              <frame id="42:527" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="42:528" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:529" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:531" name="uiux-img-1" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:532" name="uiux-img-1" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:533" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:534" name="img-name" x="16" y="0" width="188" height="26">
+                    <text id="42:535" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:536" name="date" x="603" y="4" width="59" height="18">
+                    <text id="42:537" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="42:538" name="list-box" x="0" y="530" width="678" height="482">
+                <frame id="42:539" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:540" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:542" name="uiux-img-2" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:543" name="uiux-img-2" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:544" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:545" name="img-name" x="16" y="0" width="188" height="26">
+                    <text id="42:546" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:547" name="date" x="603" y="4" width="59" height="18">
+                    <text id="42:548" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:549" name="list" x="-1.5" y="1060" width="678" height="1012">
+              <frame id="42:550" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="42:551" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:552" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:554" name="uiux-img-3" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:555" name="uiux-img-3" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:556" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:557" name="img-name" x="16" y="0" width="188" height="26">
+                    <text id="42:558" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:559" name="date" x="603" y="4" width="59" height="18">
+                    <text id="42:560" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="42:561" name="list-box" x="0" y="530" width="678" height="482">
+                <frame id="42:562" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:563" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:565" name="uiux-img-4" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:566" name="uiux-img-4" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:567" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:568" name="img-name" x="16" y="0" width="188" height="26">
+                    <text id="42:569" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:570" name="date" x="603" y="4" width="59" height="18">
+                    <text id="42:571" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+            <frame id="42:572" name="list" x="-1.5" y="2120" width="678" height="1012">
+              <frame id="42:573" name="list-box" x="0" y="0" width="678" height="482">
+                <frame id="42:574" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:575" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:577" name="uiux-img-5" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:578" name="uiux-img-5" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:579" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:580" name="img-name" x="16" y="0" width="188" height="26">
+                    <text id="42:581" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:582" name="date" x="603" y="4" width="59" height="18">
+                    <text id="42:583" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="42:584" name="list-box" x="0" y="530" width="678" height="482">
+                <frame id="42:585" name="heart-box" x="0" y="25" width="678" height="24">
+                  <frame id="42:586" name="heart" x="629" y="0" width="25" height="24" />
+                </frame>
+                <frame id="42:588" name="uiux-img-6" x="0" y="59" width="678" height="362">
+                  <rounded-rectangle id="42:589" name="uiux-img-6" x="0" y="0" width="678" height="362" />
+                </frame>
+                <frame id="42:590" name="uiux-img-name" x="0" y="431" width="678" height="26">
+                  <frame id="42:591" name="img-name" x="16" y="0" width="188" height="26">
+                    <text id="42:592" name="Tamburins Cosmetic" x="0" y="0" width="188" height="26" />
+                  </frame>
+                  <frame id="42:593" name="date" x="603" y="4" width="59" height="18">
+                    <text id="42:594" name="2025.08" x="0" y="0" width="59" height="18" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="42:595" name="dasktop-section-contact" x="0" y="11556.75" width="768" height="877">
+      <frame id="42:596" name="contact-inner" x="24" y="140" width="720" height="597">
+        <frame id="42:597" name="section-main-title" x="-218.5" y="0" width="1157" height="140">
+          <text id="42:598" name="CONTACT" x="248" y="0" width="661" height="140" />
+          <frame id="42:599" name="section-deco-title" x="707.294921875" y="-89" width="155.79377502202988" height="106.42882317304611">
+            <text id="42:600" name="ME" x="40" y="20" width="70.62371909618378" height="55.53998380899429" />
+          </frame>
+        </frame>
+        <frame id="42:601" name="section-text-box" x="0" y="220" width="720" height="124">
+          <frame id="42:602" name="sub-title" x="0" y="0" width="720" height="82">
+            <text id="42:603" name="“Do you want to get a job at a large, solid company?”" x="120" y="0" width="480" height="82" />
+          </frame>
+          <frame id="42:604" name="sub-text" x="0" y="90" width="720" height="34">
+            <text id="42:605" name="여러분의 잠재된 재능까지 끌어내어 최신트렌드에 맞는 포트폴리오로 웹전문가의 첫발을 딛을 수 있도록 J.young이 함께합니다." x="166" y="0" width="388" height="34" />
+          </frame>
+        </frame>
+        <frame id="42:606" name="contact-tel" x="-3" y="424" width="726" height="173">
+          <text id="42:607" name="000 1234 5678" x="60" y="25" width="606" height="128" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</canvas>IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

@@ -1,0 +1,110 @@
+const imgPaperAirplane = "http://localhost:3845/assets/e39fb8a26669e936caa1c488193cf942aa5c0664.svg";
+const imgCheckIcon = "http://localhost:3845/assets/4a48991a33f2cc618f369f97ee15532d3e14ab31.svg";
+
+export default function DasktopSectionAbout() {
+  return (
+    <div className="content-stretch flex flex-col items-start pb-[var(--padding\/padding-bottom-about,160px)] pt-[var(--padding\/padding-top-about,320px)] relative size-full" data-node-id="42:27" data-name="dasktop-section-about">
+      <div className="content-stretch flex flex-col gap-[var(--gap\/gap-about-inner,80px)] items-center relative shrink-0 w-[1740px]" data-node-id="42:28" data-name="about-inner">
+        <div className="content-stretch flex gap-[10px] items-center justify-center max-w-[432px] min-w-[432px] relative shrink-0 w-[432px]" data-node-id="42:29" data-name="section-main-title">
+          <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/martian-mono,'Martian_Mono:Bold')] font-bold leading-none max-w-[432px] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-section-main-title,180px)] text-center tracking-[-5.4px]" data-node-id="42:30" style={{ fontVariationSettings: "'wdth' 100" }}>
+            ME
+          </p>
+          <div className="absolute flex h-[142.131px] items-center justify-center left-[-39px] top-[-97px] w-[256.043px]">
+            <div className="-rotate-13 flex-none">
+              <div className="bg-[var(--color\/color-accent-main,#21a0aa)] content-stretch flex items-center justify-center pb-[var(--padding\/padding-bottom-deco-title,20px)] pt-[var(--padding\/padding-top-deco-title,30px)] px-[var(--padding\/padding-horizontal-deco-title,70px)] relative" data-node-id="42:31" data-name="section-deco-title">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-none not-italic relative shrink-0 text-[color:var(--color\/color-white,white)] text-[length:var(--font\/font-deco-title,50px)] tracking-[-1.5px] whitespace-nowrap" data-node-id="42:32">
+                  ABOUT
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="absolute h-[100px] left-[365px] top-[195px] w-[133px]" data-node-id="42:33" data-name="paper-airplane">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgPaperAirplane} />
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--gap\/gap-about-main-text,72px)] items-center relative shrink-0 w-full" data-node-id="42:36" data-name="abuot-main-text">
+          <div className="content-stretch flex flex-col gap-[8px] items-center relative shrink-0 w-full" data-node-id="42:37" data-name="section-text-box">
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:38" data-name="sub-title">
+              <div className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'Pacifico:Regular')] font-normal leading-[0] relative shrink-0 text-[0px] text-[color:var(--color\/color-black,black)] text-center whitespace-nowrap" data-node-id="42:39" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>
+                <p className="mb-0 text-[52px] whitespace-pre">
+                  <span className="font-['PP_Editorial_New:Italic'] italic leading-[normal]" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>
+                    “UI/UX, FrontEnd [Practical + Lecture]”
+                  </span>
+                  <span className="font-['PP_Editorial_New:Regular'] leading-[normal]" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{` `}</span>
+                </p>
+                <p className="font-['PP_Editorial_New:Regular'] leading-[normal] text-[52px] whitespace-pre" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>
+                  25years of experience!
+                </p>
+              </div>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:40" data-name="sub-text">
+              <div className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[0] relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-text-box-sub-text,16px)] text-center tracking-[-0.48px] whitespace-nowrap" data-node-id="42:41">
+                <p className="leading-[normal] mb-0 whitespace-pre">{`“UI/UX, 프론트엔드[실무 + 강의]25년차! 최신 트렌드를 분석하여, `}</p>
+                <p className="leading-[normal] whitespace-pre">실무에서 인정받는 인재 양성을 목표로 열정을 다하는 강사 J.young입니다”</p>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex gap-[var(--gap\/gap-about-bottom-box,66px)] items-start relative shrink-0" data-node-id="42:42" data-name="about-buttom-box">
+            <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:43" data-name="edu-title">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] font-normal leading-[normal] relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-edu-title,28px)] text-center tracking-[-0.56px] whitespace-nowrap" data-node-id="42:44" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{`Educational Goals `}</p>
+            </div>
+            <div className="content-stretch flex flex-col gap-[10px] items-start relative self-stretch shrink-0 w-[661px]" data-node-id="42:45" data-name="edu-text">
+              <div className="content-stretch flex gap-[16px] items-center relative shrink-0 w-full" data-node-id="42:46" data-name="edu-list">
+                <div className="h-[15px] relative shrink-0 w-[14px]" data-node-id="42:47" data-name="check-icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheckIcon} />
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-[454px]" data-node-id="42:49" data-name="edu-list-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/pretendard,'Pretendard:Regular')] font-normal leading-[normal] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-edu-list-text,20px)] tracking-[-0.6px]" data-node-id="42:50" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{`최신트렌드를 분석하여 내것화 시킬수 있는 UI디자이너 `}</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[16px] items-center relative shrink-0 w-full" data-node-id="42:51" data-name="edu-list">
+                <div className="h-[15px] relative shrink-0 w-[14px]" data-node-id="42:52" data-name="check-icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheckIcon} />
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-[540px]" data-node-id="42:54" data-name="edu-list-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/pretendard,'Pretendard:Regular')] font-normal leading-[normal] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-edu-list-text,20px)] tracking-[-0.6px]" data-node-id="42:55" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{`사용자의 니즈와 문제를 도출하여 솔루션을 제시하는 UX디자이너 `}</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[16px] items-center relative shrink-0 w-full" data-node-id="42:56" data-name="edu-list">
+                <div className="h-[15px] relative shrink-0 w-[14px]" data-node-id="42:57" data-name="check-icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheckIcon} />
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-[634px]" data-node-id="42:59" data-name="edu-list-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/pretendard,'Pretendard:Regular')] font-normal leading-[normal] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-edu-list-text,20px)] tracking-[-0.6px]" data-node-id="42:60" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{`html/css/js/react를 통한 최신 트렌드에 적합한 웹사이트를 구현하는 개발자 `}</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[16px] items-center relative shrink-0 w-full" data-node-id="42:61" data-name="edu-list">
+                <div className="h-[15px] relative shrink-0 w-[14px]" data-node-id="42:62" data-name="check-icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheckIcon} />
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-[489px]" data-node-id="42:64" data-name="edu-list-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/pretendard,'Pretendard:Regular')] font-normal leading-[normal] min-w-px relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-edu-list-text,20px)] tracking-[-0.6px]" data-node-id="42:65" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{`면접관의 눈길을 사로잡는 포폴제작으로 합격하는 디자이너 `}</p>
+                </div>
+              </div>
+              <div className="content-stretch flex gap-[16px] items-center relative shrink-0 w-full" data-node-id="42:66" data-name="edu-list">
+                <div className="h-[15px] relative shrink-0 w-[14px]" data-node-id="42:67" data-name="check-icon">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCheckIcon} />
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0 w-[411px]" data-node-id="42:69" data-name="edu-list-text">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/pretendard,'Pretendard:Regular')] leading-[normal] min-w-px not-italic relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-edu-list-text,20px)] tracking-[-0.6px]" data-node-id="42:70">
+                    생성형AI로 업무 생산성과 효율을 극대화하는 인재
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+Image assets are stored on a localhost server. Clients can use these images directly in code as a way to view the image assets the same way they would other remote servers. Images and SVGs will be stored as constants, e.g. const image = 'http://localhost:3845/assets/10c13ac1a228a365cb98a0064b1d5afbc84887b2.png' These constants will be used in the code as the source for the image, e.g. <img src={image} /> This is true for both images and SVGs, so you can use the same approach for both types of assets.
+IMPORTANT: After you call this tool, you MUST call get_screenshot to get a screenshot of the node for context.

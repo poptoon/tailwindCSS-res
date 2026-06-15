@@ -1,0 +1,194 @@
+const imgUiuxImg1 = "http://localhost:3845/assets/279c6b30e0357977bde7687728c4590099425d84.png";
+const imgUiuxImg2 = "http://localhost:3845/assets/33b5fcd9b04df733ed92933155db4fa1bf9039f7.png";
+const imgUiuxImg3 = "http://localhost:3845/assets/5d850a1a1f013469a277b3a0186926abd41c62f2.png";
+const imgUiuxImg4 = "http://localhost:3845/assets/3996c399076f11a0a61fc7e1f06f200773744927.png";
+const imgUiuxImg5 = "http://localhost:3845/assets/6d9ec4bf2e4132db9e9e1031596de61cc023934a.png";
+const imgUiuxImg6 = "http://localhost:3845/assets/d331bfa13140d7a7a75df8d09af7456bf3c1a76d.png";
+const imgHeart = "http://localhost:3845/assets/8cd71f9a4e349e3df8cc98d1ef69bfc66717ce95.svg";
+
+export default function DasktopSectionUiux() {
+  return (
+    <div className="content-center flex flex-wrap gap-y-[10px] items-center justify-center pb-[var(--padding\/padding-bottom-uiux,240px)] pt-[var(--padding\/padding-top-uiux,320px)] relative size-full" data-node-id="42:515" data-name="dasktop-section-uiux">
+      <div className="content-stretch flex flex-col gap-[var(--gap\/gap-uiux-inner,310px)] items-center relative shrink-0 w-[1740px]" data-node-id="42:516" data-name="uiux-inner">
+        <div className="bg-[var(--color\/color-black,black)] content-stretch flex flex-col gap-[var(--gap\/gap-small-title-box,32px)] items-center py-[var(--padding\/padding-vertical-small-title-box,118px)] relative rounded-[var(--radius\/radius-small-title-box,34px)] shrink-0 w-[1440px]" data-node-id="42:517" data-name="small-title-box">
+          <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:518" data-name="small-main-title">
+            <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[127px] not-italic relative shrink-0 text-[color:var(--color\/color-white,white)] text-[length:var(--font\/font-small-main-title,100px)] text-center whitespace-nowrap" data-node-id="42:519">
+              UIUX
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[var(--gap\/gap-small-sub-box,8px)] items-center relative shrink-0 w-[457px]" data-node-id="42:520" data-name="small-sub-box">
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:521" data-name="small-sub-title">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[normal] not-italic relative shrink-0 text-[color:var(--color\/color-white,white)] text-[length:var(--font\/font-small-sub-tilte,24px)] text-center whitespace-nowrap" data-node-id="42:522">
+                We designed the user experience
+              </p>
+            </div>
+            <div className="content-stretch flex items-center justify-center relative shrink-0 w-full" data-node-id="42:523" data-name="smaill-sub-text">
+              <div className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[0] relative shrink-0 text-[color:var(--color\/color-white,white)] text-[length:var(--font\/font-small-sub-text,14px)] text-center tracking-[-0.42px] whitespace-nowrap" data-node-id="42:524">
+                <p className="leading-[1.1] mb-0 whitespace-pre">{`데스크 리서치를 통한 사용자의 니즈와 문제점을 파악하여  `}</p>
+                <p className="leading-[1.1] whitespace-pre">개선점을 도출한 UIUX process</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-col gap-[var(--gap\/gap-uiux-box,64px)] items-center relative shrink-0 w-[1440px]" data-node-id="42:525" data-name="uiux-box">
+          <div className="content-center flex flex-wrap gap-[var(--gap\/gap-uiux-box-list,48px_84px)] items-center max-w-[1440px] min-w-[678px] relative shrink-0 w-full" data-node-id="42:526" data-name="list">
+            <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[var(--gap\/gap-uiux-list-box,10px)] items-start py-[var(--padding\/padding-vertical-list-box,25px)] relative rounded-[var(--radius\/radius-uiux-list-box,40px)] shrink-0 w-[678px]" data-node-id="42:527" data-name="list-box">
+              <div className="content-stretch flex flex-col items-end justify-center pr-[var(--padding\/padding-right-heart-box,24px)] relative shrink-0 w-full" data-node-id="42:528" data-name="heart-box">
+                <div className="h-[24px] relative shrink-0 w-[25px]" data-node-id="42:529" data-name="heart">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHeart} />
+                </div>
+              </div>
+              <div className="h-[362px] relative shrink-0 w-full" data-node-id="42:531" data-name="uiux-img-1">
+                <div className="absolute h-[362px] left-0 top-0 w-[678px]" data-node-id="42:532" data-name="uiux-img-1">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgUiuxImg1} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between px-[var(--padding\/padding-horizontal-uiux-name-box,24px)] relative shrink-0 w-full" data-node-id="42:533" data-name="uiux-img-name">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:534" data-name="img-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[1.1] not-italic relative shrink-0 text-[24px] text-[color:var(--color\/color-black,black)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="42:535">
+                    Tamburins Cosmetic
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:536" data-name="date">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] relative shrink-0 text-[16px] text-[color:var(--color\/color-black,black)] tracking-[-0.48px] whitespace-nowrap" data-node-id="42:537">
+                    2025.08
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[var(--gap\/gap-uiux-list-box,10px)] items-end py-[var(--padding\/padding-vertical-list-box,25px)] relative rounded-[var(--radius\/radius-uiux-list-box,40px)] shrink-0 w-[678px]" data-node-id="42:538" data-name="list-box">
+              <div className="content-stretch flex flex-col items-end justify-center pr-[var(--padding\/padding-right-heart-box,24px)] relative shrink-0 w-full" data-node-id="42:539" data-name="heart-box">
+                <div className="h-[24px] relative shrink-0 w-[25px]" data-node-id="42:540" data-name="heart">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHeart} />
+                </div>
+              </div>
+              <div className="h-[362px] relative shrink-0 w-full" data-node-id="42:542" data-name="uiux-img-2">
+                <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[362px] left-1/2 top-1/2 w-[678px]" data-node-id="42:543" data-name="uiux-img-2">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgUiuxImg2} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between px-[var(--padding\/padding-horizontal-uiux-name-box,24px)] relative shrink-0 w-full" data-node-id="42:544" data-name="uiux-img-name">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:545" data-name="img-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[1.1] not-italic relative shrink-0 text-[24px] text-[color:var(--color\/color-black,black)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="42:546">
+                    Tamburins Cosmetic
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:547" data-name="date">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] relative shrink-0 text-[16px] text-[color:var(--color\/color-black,black)] tracking-[-0.48px] whitespace-nowrap" data-node-id="42:548">
+                    2025.08
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-center flex flex-wrap gap-[var(--gap\/gap-uiux-box-list,48px_84px)] items-center max-w-[1440px] min-w-[678px] relative shrink-0 w-full" data-node-id="42:549" data-name="list">
+            <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[var(--gap\/gap-uiux-list-box,10px)] items-start py-[var(--padding\/padding-vertical-list-box,25px)] relative rounded-[var(--radius\/radius-uiux-list-box,40px)] shrink-0 w-[678px]" data-node-id="42:550" data-name="list-box">
+              <div className="content-stretch flex flex-col items-end justify-center pr-[var(--padding\/padding-right-heart-box,24px)] relative shrink-0 w-full" data-node-id="42:551" data-name="heart-box">
+                <div className="h-[24px] relative shrink-0 w-[25px]" data-node-id="42:552" data-name="heart">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHeart} />
+                </div>
+              </div>
+              <div className="h-[362px] relative shrink-0 w-full" data-node-id="42:554" data-name="uiux-img-3">
+                <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[362px] left-1/2 top-1/2 w-[678px]" data-node-id="42:555" data-name="uiux-img-3">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgUiuxImg3} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between px-[var(--padding\/padding-horizontal-uiux-name-box,24px)] relative shrink-0 w-full" data-node-id="42:556" data-name="uiux-img-name">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:557" data-name="img-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[1.1] not-italic relative shrink-0 text-[24px] text-[color:var(--color\/color-black,black)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="42:558">
+                    Tamburins Cosmetic
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:559" data-name="date">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] relative shrink-0 text-[16px] text-[color:var(--color\/color-black,black)] tracking-[-0.48px] whitespace-nowrap" data-node-id="42:560">
+                    2025.08
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[var(--gap\/gap-uiux-list-box,10px)] items-end py-[var(--padding\/padding-vertical-list-box,25px)] relative rounded-[var(--radius\/radius-uiux-list-box,40px)] shrink-0 w-[678px]" data-node-id="42:561" data-name="list-box">
+              <div className="content-stretch flex flex-col items-end justify-center pr-[var(--padding\/padding-right-heart-box,24px)] relative shrink-0 w-full" data-node-id="42:562" data-name="heart-box">
+                <div className="h-[24px] relative shrink-0 w-[25px]" data-node-id="42:563" data-name="heart">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHeart} />
+                </div>
+              </div>
+              <div className="h-[362px] relative shrink-0 w-full" data-node-id="42:565" data-name="uiux-img-4">
+                <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[362px] left-1/2 top-1/2 w-[678px]" data-node-id="42:566" data-name="uiux-img-4">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgUiuxImg4} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between px-[var(--padding\/padding-horizontal-uiux-name-box,24px)] relative shrink-0 w-full" data-node-id="42:567" data-name="uiux-img-name">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:568" data-name="img-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[1.1] not-italic relative shrink-0 text-[24px] text-[color:var(--color\/color-black,black)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="42:569">
+                    Tamburins Cosmetic
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:570" data-name="date">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] relative shrink-0 text-[16px] text-[color:var(--color\/color-black,black)] tracking-[-0.48px] whitespace-nowrap" data-node-id="42:571">
+                    2025.08
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-center flex flex-wrap gap-[var(--gap\/gap-uiux-box-list,48px_84px)] items-center max-w-[1440px] min-w-[678px] relative shrink-0 w-full" data-node-id="42:572" data-name="list">
+            <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[var(--gap\/gap-uiux-list-box,10px)] items-start py-[var(--padding\/padding-vertical-list-box,25px)] relative rounded-[var(--radius\/radius-uiux-list-box,40px)] shrink-0 w-[678px]" data-node-id="42:573" data-name="list-box">
+              <div className="content-stretch flex flex-col items-end justify-center pr-[var(--padding\/padding-right-heart-box,24px)] relative shrink-0 w-full" data-node-id="42:574" data-name="heart-box">
+                <div className="h-[24px] relative shrink-0 w-[25px]" data-node-id="42:575" data-name="heart">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHeart} />
+                </div>
+              </div>
+              <div className="h-[362px] relative shrink-0 w-full" data-node-id="42:577" data-name="uiux-img-5">
+                <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[362px] left-1/2 top-1/2 w-[678px]" data-node-id="42:578" data-name="uiux-img-5">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgUiuxImg5} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between px-[var(--padding\/padding-horizontal-uiux-name-box,24px)] relative shrink-0 w-full" data-node-id="42:579" data-name="uiux-img-name">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:580" data-name="img-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[1.1] not-italic relative shrink-0 text-[24px] text-[color:var(--color\/color-black,black)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="42:581">
+                    Tamburins Cosmetic
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:582" data-name="date">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] relative shrink-0 text-[16px] text-[color:var(--color\/color-black,black)] tracking-[-0.48px] whitespace-nowrap" data-node-id="42:583">
+                    2025.08
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="bg-[var(--color\/color-white,white)] border-2 border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col gap-[var(--gap\/gap-uiux-list-box,10px)] items-end py-[var(--padding\/padding-vertical-list-box,25px)] relative rounded-[var(--radius\/radius-uiux-list-box,40px)] shrink-0 w-[678px]" data-node-id="42:584" data-name="list-box">
+              <div className="content-stretch flex flex-col items-end justify-center pr-[var(--padding\/padding-right-heart-box,24px)] relative shrink-0 w-full" data-node-id="42:585" data-name="heart-box">
+                <div className="h-[24px] relative shrink-0 w-[25px]" data-node-id="42:586" data-name="heart">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHeart} />
+                </div>
+              </div>
+              <div className="h-[362px] relative shrink-0 w-full" data-node-id="42:588" data-name="uiux-img-6">
+                <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[362px] left-1/2 top-1/2 w-[678px]" data-node-id="42:589" data-name="uiux-img-6">
+                  <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgUiuxImg6} />
+                </div>
+              </div>
+              <div className="content-stretch flex items-center justify-between px-[var(--padding\/padding-horizontal-uiux-name-box,24px)] relative shrink-0 w-full" data-node-id="42:590" data-name="uiux-img-name">
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:591" data-name="img-name">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] leading-[1.1] not-italic relative shrink-0 text-[24px] text-[color:var(--color\/color-black,black)] text-center tracking-[-0.72px] whitespace-nowrap" data-node-id="42:592">
+                    Tamburins Cosmetic
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center justify-center relative shrink-0" data-node-id="42:593" data-name="date">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/montserrat,'Montserrat:Regular')] font-normal leading-[1.1] relative shrink-0 text-[16px] text-[color:var(--color\/color-black,black)] tracking-[-0.48px] whitespace-nowrap" data-node-id="42:594">
+                    2025.08
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.Image assets are stored on a localhost server. Clients can use these images directly in code as a way to view the image assets the same way they would other remote servers. Images and SVGs will be stored as constants, e.g. const image = 'http://localhost:3845/assets/10c13ac1a228a365cb98a0064b1d5afbc84887b2.png' These constants will be used in the code as the source for the image, e.g. <img src={image} /> This is true for both images and SVGs, so you can use the same approach for both types of assets.IMPORTANT: After you call this tool, you MUST call get_screenshot to get a screenshot of the node for context.

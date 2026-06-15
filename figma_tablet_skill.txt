@@ -1,0 +1,112 @@
+const imgGroup = "http://localhost:3845/assets/57b5fd01c443782c3b3148bca2be43da1238ebd6.svg";
+const imgGroup1 = "http://localhost:3845/assets/98ef7863ec187dca6f71587f0f91a56942875dea.svg";
+const imgGroup2 = "http://localhost:3845/assets/00ae971385b6d027861dc0ae02635772e1364f01.svg";
+const imgGroup3 = "http://localhost:3845/assets/42429da9cb895ef8b4206f089f2778888ebdbb62.svg";
+const imgGroup4 = "http://localhost:3845/assets/e1b479d7bf9541061adc87313e0e93fd3dd5df7b.svg";
+
+export default function DasktopSectionSkill() {
+  return (
+    <div className="content-stretch flex flex-col items-start relative size-full" data-node-id="42:71" data-name="dasktop-section-skill">
+      <div className="h-[1225px] relative shrink-0 w-[1740px]" data-node-id="42:72">
+        <div className="absolute h-[100px] left-[126px] overflow-clip top-[1017px] w-[77px]" data-node-id="42:73" data-name="skill-icon5">
+          <div className="absolute inset-[1.81%_4.72%_1.07%_3.18%]" data-node-id="42:74" data-name="group">
+            <div className="absolute inset-[-1.03%_-1.41%_0_-1.41%]">
+              <img alt="" className="block max-w-none size-full" src={imgGroup} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[100px] left-[737px] overflow-clip top-[807px] w-[89px]" data-node-id="42:81" data-name="skill-icon4">
+          <div className="absolute inset-[1.37%_14.6%_0.35%_17.46%]" data-node-id="42:82" data-name="group">
+            <div className="absolute inset-[-1.86%_-2.96%_0_0]">
+              <img alt="" className="block max-w-none size-full" src={imgGroup1} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[100px] left-[159px] overflow-clip top-[580px] w-[104px]" data-node-id="42:85" data-name="skill-icon3">
+          <div className="absolute inset-[23.97%_3.06%_1.2%_0]" data-node-id="42:86" data-name="group">
+            <div className="absolute inset-[-0.4%_-0.95%_0_0]">
+              <img alt="" className="block max-w-none size-full" src={imgGroup2} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[100px] left-[764px] overflow-clip top-[318px] w-[111px]" data-node-id="42:103" data-name="skill-icon2">
+          <div className="absolute inset-[11.06%_12.13%_0.72%_1.11%]" data-node-id="42:104" data-name="group">
+            <div className="absolute inset-[-1.14%_0_0_0]">
+              <img alt="" className="block max-w-none size-full" src={imgGroup3} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute h-[100px] left-[201px] overflow-clip top-[66px] w-[101px]" data-node-id="42:112" data-name="skill-icon1">
+          <div className="absolute inset-[2.71%_1.24%_2.69%_1%]" data-node-id="42:113" data-name="group">
+            <div className="absolute inset-[-0.43%_0_0_-0.41%]">
+              <img alt="" className="block max-w-none size-full" src={imgGroup4} />
+            </div>
+          </div>
+        </div>
+        <div className="absolute flex h-[140.782px] items-center justify-center left-[240px] top-[976px] w-[539.866px]">
+          <div className="flex-none rotate-[-3.87deg]">
+            <div className="bg-[var(--color\/color-white,white)] border border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col items-center justify-center pb-[var(--padding\/padding-bottom-skill-text,15px)] pt-[var(--padding\/padding-top-skill-text,30px)] px-[var(--padding\/padding-horizontal-skill-text,70px)] relative rounded-[var(--radius\/radius-skill-text,80px)]" data-node-id="42:118" data-name="skill-text-7">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Ultralight')] leading-[var(--line-height\/line-height-skill-text,60px)] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-skill-text,70px)] tracking-[-2.1px] whitespace-nowrap" data-node-id="42:119">
+                VIBE CODING
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="absolute flex h-[169.283px] items-center justify-center left-[105px] top-[795px] w-[626.595px]">
+          <div className="flex-none rotate-[6.01deg]">
+            <div className="bg-[var(--color\/color-white,white)] border border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col items-center justify-center pb-[var(--padding\/padding-bottom-skill-text,15px)] pt-[var(--padding\/padding-top-skill-text,30px)] px-[var(--padding\/padding-horizontal-skill-text,70px)] relative rounded-[var(--radius\/radius-skill-text,80px)]" data-node-id="42:120" data-name="skill-text-6">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Ultralight')] leading-[var(--line-height\/line-height-skill-text,60px)] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-skill-text,70px)] tracking-[-2.1px] whitespace-nowrap" data-node-id="42:121">
+                GEMERATIVE AI
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-[var(--color\/color-white,white)] border border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col items-center justify-center left-[338px] pb-[var(--padding\/padding-bottom-skill-text,15px)] pt-[var(--padding\/padding-top-skill-text,30px)] px-[var(--padding\/padding-horizontal-skill-text,70px)] rounded-[var(--radius\/radius-skill-text,80px)] top-[698px]" data-node-id="42:122" data-name="skill-text-5">
+          <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Ultralight')] leading-[var(--line-height\/line-height-skill-text,60px)] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-skill-text,70px)] tracking-[-2.1px] whitespace-nowrap" data-node-id="42:123">
+            PORTFOLIO
+          </p>
+        </div>
+        <div className="absolute flex h-[130.056px] items-center justify-center left-[303px] top-[552px] w-[348.841px]">
+          <div className="flex-none rotate-[-4.25deg]">
+            <div className="bg-[var(--color\/color-white,white)] border border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col items-center justify-center pb-[var(--padding\/padding-bottom-skill-text,15px)] pt-[var(--padding\/padding-top-skill-text,30px)] px-[var(--padding\/padding-horizontal-skill-text,70px)] relative rounded-[var(--radius\/radius-skill-text,80px)]" data-node-id="42:124" data-name="skill-text-4">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Ultralight')] leading-[var(--line-height\/line-height-skill-text,60px)] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-skill-text,70px)] tracking-[-2.1px] whitespace-nowrap" data-node-id="42:125">
+                REACT
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="absolute flex h-[156.058px] items-center justify-center left-[253px] top-[401px] w-[495.389px]">
+          <div className="flex-none rotate-[6.09deg]">
+            <div className="bg-[var(--color\/color-white,white)] border border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col items-center justify-center pb-[var(--padding\/padding-bottom-skill-text,15px)] pt-[var(--padding\/padding-top-skill-text,30px)] px-[var(--padding\/padding-horizontal-skill-text,70px)] relative rounded-[var(--radius\/radius-skill-text,80px)]" data-node-id="42:126" data-name="skill-text-3">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Ultralight')] leading-[var(--line-height\/line-height-skill-text,60px)] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-skill-text,70px)] tracking-[-2.1px] whitespace-nowrap" data-node-id="42:127">
+                JAVASCRIPT
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="absolute flex h-[151.002px] items-center justify-center left-[298.46px] top-[229.95px] w-[458.449px]">
+          <div className="flex-none rotate-[-5.94deg]">
+            <div className="bg-[var(--color\/color-white,white)] border border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col items-center justify-center pb-[var(--padding\/padding-bottom-skill-text,15px)] pt-[var(--padding\/padding-top-skill-text,30px)] px-[var(--padding\/padding-horizontal-skill-text,70px)] relative rounded-[var(--radius\/radius-skill-text,80px)]" data-node-id="42:128" data-name="skill-text-2">
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Ultralight')] leading-[var(--line-height\/line-height-skill-text,60px)] not-italic relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-skill-text,70px)] tracking-[-2.1px] whitespace-nowrap" data-node-id="42:129">
+                HTML/CSS
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-[var(--color\/color-white,white)] border border-[var(--color\/color-black,black)] border-solid content-stretch flex flex-col items-center justify-center left-[391px] pb-[var(--padding\/padding-bottom-skill-text,15px)] pt-[var(--padding\/padding-top-skill-text,30px)] px-[var(--padding\/padding-horizontal-skill-text,70px)] rounded-[var(--radius\/radius-skill-text,80px)] top-[118px]" data-node-id="42:130" data-name="skill-text-1">
+          <p className="[word-break:break-word] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Ultralight')] font-light leading-[var(--line-height\/line-height-skill-text,60px)] relative shrink-0 text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-skill-text,70px)] tracking-[-2.1px] whitespace-nowrap" data-node-id="42:131" style={{ fontVariationSettings: "'CTGR' 0, 'wdth' 100" }}>{`UI/UX `}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+Image assets are stored on a localhost server. Clients can use these images directly in code as a way to view the image assets the same way they would other remote servers. Images and SVGs will be stored as constants, e.g. const image = 'http://localhost:3845/assets/10c13ac1a228a365cb98a0064b1d5afbc84887b2.png' These constants will be used in the code as the source for the image, e.g. <img src={image} /> This is true for both images and SVGs, so you can use the same approach for both types of assets.
+IMPORTANT: After you call this tool, you MUST call get_screenshot to get a screenshot of the node for context.

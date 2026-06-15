@@ -1,0 +1,27 @@
+<frame id="42:19" name="dasktop-section-hero" x="0" y="72" width="960" height="1276">
+  <frame id="42:20" name="hero-inner" x="0" y="24" width="960" height="635">
+    <frame id="42:21" name="hero-main-title" x="0" y="0" width="960" height="471">
+      <text id="42:22" name="UI/UX FRONTEND INSTRUCTOR" x="0" y="24" width="829" height="447" />
+    </frame>
+    <frame id="42:23" name="hero-sub-text" x="0" y="490" width="960" height="145">
+      <text id="42:24" name="We train professionals by creating high-quality portfolios through practical training starting from the basics!" x="8" y="0" width="338" height="145" />
+    </frame>
+  </frame>
+  <frame id="42:25" name="hero-img" x="296" y="612" width="664" height="664">
+    <rounded-rectangle id="42:26" name="Vector" x="0" y="0" width="664" height="736" />
+  </frame>
+</frame>
+<frame id="42:9" name="dasktop-header" x="0" y="0" width="960" height="72">
+  <frame id="42:10" name="logo" x="0" y="20" width="480" height="32">
+    <text id="42:11" name="logo" x="6" y="5" width="37" height="22" />
+  </frame>
+  <frame id="42:12" name="gnb" x="480" y="26" width="480" height="20">
+    <text id="42:13" name="Home" x="-32" y="0" width="48" height="20" />
+    <text id="42:14" name="about" x="52" y="0" width="54" height="20" />
+    <text id="42:15" name="skill" x="142" y="0" width="46" height="20" />
+    <text id="42:16" name="project" x="224" y="0" width="69" height="20" />
+    <text id="42:17" name="uiux" x="329" y="0" width="42" height="20" />
+    <text id="42:18" name="contact" x="407" y="0" width="73" height="20" />
+  </frame>
+</frame>
+IMPORTANT: The user has selected multiple nodes, so you have received a sparse metadata response. You MUST call get_design_context on the nodes or their sublayers individually based on their IDs to implement the design.

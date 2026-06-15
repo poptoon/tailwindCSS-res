@@ -1,0 +1,41 @@
+export default function DasktopHeader() {
+  return (
+    <div className="content-stretch flex items-center justify-between py-[20px] relative size-full" data-node-id="42:9" data-name="dasktop-header">
+      <div className="content-stretch flex flex-[1_0_0] items-center min-w-px px-[6px] py-[5px] relative" data-node-id="42:10" data-name="logo">
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[normal] not-italic relative shrink-0 text-[18px] text-[color:var(--color\/color-black,black)] text-center whitespace-nowrap" data-node-id="42:11">
+          logo
+        </p>
+      </div>
+      <div className="[word-break:break-word] content-stretch flex flex-[1_0_0] font-[family-name:var(--font-family\/pp-editorial-new,'PP_Editorial_New:Regular')] gap-[36px] items-center justify-end leading-[normal] min-w-px not-italic relative text-[color:var(--color\/color-black,black)] text-[length:var(--font\/font-kr-text,16px)] uppercase whitespace-nowrap" data-node-id="42:12" data-name="gnb">
+        <p className="relative shrink-0" data-node-id="42:13">
+          Home
+        </p>
+        <p className="relative shrink-0" data-node-id="42:14">
+          about
+        </p>
+        <p className="relative shrink-0" data-node-id="42:15">
+          skill
+        </p>
+        <p className="relative shrink-0" data-node-id="42:16">
+          project
+        </p>
+        <p className="relative shrink-0" data-node-id="42:17">
+          uiux
+        </p>
+        <p className="relative shrink-0" data-node-id="42:18">
+          contact
+        </p>
+      </div>
+    </div>
+  );
+}
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+Image assets are stored on a localhost server. Clients can use these images directly in code as a way to view the image assets the same way they would other remote servers. Images and SVGs will be stored as constants, e.g. const image = 'http://localhost:3845/assets/10c13ac1a228a365cb98a0064b1d5afbc84887b2.png' These constants will be used in the code as the source for the image, e.g. <img src={image} /> This is true for both images and SVGs, so you can use the same approach for both types of assets.
+IMPORTANT: After you call this tool, you MUST call get_screenshot to get a screenshot of the node for context.
