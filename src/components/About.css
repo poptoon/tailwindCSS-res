@@ -203,16 +203,6 @@
     gap: 72px;
   }
 
-  .dasktop-section-about .sub-title p {
-    font-size: clamp(32px, 5.08vw, 52px);
-    line-height: 1.2;
-  }
-
-  .dasktop-section-about .sub-text p {
-    font-size: ;
-    line-height: 1.2;
-    letter-spacing: -0.48px;
-  }
 
   .dasktop-section-about .about-buttom-box {
     gap: 24px;
@@ -237,7 +227,7 @@
     letter-spacing: -0.6px;
   }
 
-  
+
 }
 
 @media (max-width: 768px) {
@@ -305,6 +295,10 @@
     align-items: center;
   }
 
+  .dasktop-section-about .about-buttom-box .edu-title {
+    width: 100%;
+  }
+
   .dasktop-section-about .about-buttom-box .edu-title p {
     font-size: ;
     line-height: 1.2;
@@ -323,5 +317,5 @@
     letter-spacing: -0.42px;
   }
 
-  
+
 }

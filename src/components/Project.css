@@ -144,15 +144,13 @@
     letter-spacing: -0.48px;
   }
 
-  
+
 }
 
 @media (max-width: 768px) {
 
   .dasktop-section-project {
     padding-top: 160px;
-    padding-left: 24px;
-    padding-right: 24px;
   }
 
   .dasktop-section-project .project-inner {
@@ -187,5 +185,5 @@
     letter-spacing: -0.42px;
   }
 
-  
+
 }
